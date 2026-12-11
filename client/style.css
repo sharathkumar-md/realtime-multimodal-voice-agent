@@ -1,0 +1,28 @@
+:root { --bg:#0f1115; --panel:#181b22; --text:#e6e6e6; --muted:#8a8f98; --accent:#4f8cff; --ok:#2fbf71; --warn:#e5a50a; --bad:#e5484d; }
+* { box-sizing: border-box; }
+body { margin:0; font:14px/1.45 system-ui, sans-serif; background:var(--bg); color:var(--text); }
+header { display:flex; justify-content:space-between; align-items:center; padding:12px 20px; border-bottom:1px solid #262a33; }
+h1 { font-size:18px; margin:0; } h2 { font-size:14px; color:var(--muted); margin:12px 0 6px; text-transform:uppercase; letter-spacing:.05em; }
+button { background:var(--accent); color:#fff; border:0; border-radius:6px; padding:7px 16px; cursor:pointer; margin-right:6px; }
+button:disabled { opacity:.4; cursor:default; }
+.controls label { color:var(--muted); margin-left:8px; }
+main { display:grid; grid-template-columns: 420px 1fr; gap:20px; padding:20px; }
+video { width:100%; border-radius:8px; background:#000; aspect-ratio:4/3; object-fit:cover; }
+.badges { margin:8px 0; }
+.badge { display:inline-block; padding:3px 10px; border-radius:999px; background:var(--panel); color:var(--muted); margin-right:6px; font-size:12px; }
+.badge.ok { background:var(--ok); color:#fff; } .badge.warn { background:var(--warn); color:#111; } .badge.bad { background:var(--bad); color:#fff; } .badge.speech { background:var(--accent); color:#fff; }
+table.stats { width:100%; border-collapse:collapse; font-size:13px; }
+table.stats th { text-align:left; color:var(--muted); font-weight:normal; padding:3px 0; }
+table.stats td { text-align:right; font-variant-numeric: tabular-nums; }
+.transcript, .log { background:var(--panel); border-radius:8px; padding:10px; overflow-y:auto; }
+.transcript { height:260px; } .log { height:280px; font:12px/1.4 ui-monospace, monospace; color:var(--muted); }
+.msg { margin:4px 0; } .msg.user::before { content:"You: "; color:var(--accent); font-weight:600; }
+.msg.spec { color:var(--muted); font-style:italic; }
+.msg.assistant::before { content:"Agent: "; color:var(--ok); font-weight:600; }
+.msg.cancelled { text-decoration: line-through; opacity:.6; }
+.keyframes { display:flex; gap:4px; min-height:48px; }
+.keyframes img { width:64px; height:48px; object-fit:cover; border-radius:4px; border:2px solid transparent; opacity:.8; }
+.keyframes img.described { border-color:var(--ok); opacity:1; }
+.scene { background:var(--panel); border-radius:8px; padding:10px; font-size:13px; }
+.scene .meta { color:var(--muted); font-size:11px; margin-top:4px; }
+.log .warn { color:var(--warn); } .log .error { color:var(--bad); }

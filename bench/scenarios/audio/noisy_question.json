@@ -1,0 +1,14 @@
+{
+  "name": "noisy_question",
+  "sample_rate": 16000,
+  "duration_s": 3.33,
+  "noise_dbfs": -32.0,
+  "speech_segments": [
+    {
+      "text": "Is there a cup on the table?",
+      "start_s": 0.6,
+      "end_s": 1.83
+    }
+  ],
+  "expected_turns": 1
+}

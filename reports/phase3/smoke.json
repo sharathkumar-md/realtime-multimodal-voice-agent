@@ -1,0 +1,153 @@
+{
+  "session_id": "597ace79bb1f",
+  "resumed_flags": [
+    false
+  ],
+  "turns": [
+    {
+      "utterance_id": 1,
+      "speech_ms": 2016,
+      "eot_detect_ms": 318.2,
+      "boundary_err_ms": 30.0,
+      "transcript": "What am I holding up to the camera right now?",
+      "reused_speculative": true,
+      "asr_after_commit_ms": 70.6,
+      "ttfab_client_ms": 851.6,
+      "ttfab_server_ms": 860.0,
+      "breakdown_ms": {
+        "spec_start_ms": 391.0,
+        "llm_first_token_ms": 485.0,
+        "first_phrase_ms": 500.0,
+        "tts_first_audio_ms": 860.0,
+        "commit_ms": 313.0
+      },
+      "llm_model": "qwen/qwen3.8-27b",
+      "visual_sources": "",
+      "answer": "I can't quite see it clearly right now, so could you hold it a bit closer to the camera?",
+      "answer_audio_s": 6.97
+    }
+  ],
+  "keyframes": [
+    {
+      "keyframe_id": 1,
+      "seq": 1,
+      "reason": "first",
+      "change": 255.0,
+      "novelty": 255.0
+    },
+    {
+      "keyframe_id": 2,
+      "seq": 14,
+      "reason": "change",
+      "change": 60.17,
+      "novelty": 60.02
+    },
+    {
+      "keyframe_id": 3,
+      "seq": 26,
+      "reason": "change",
+      "change": 42.6,
+      "novelty": 42.76
+    },
+    {
+      "keyframe_id": 4,
+      "seq": 50,
+      "reason": "change",
+      "change": 49.87,
+      "novelty": 30.9
+    },
+    {
+      "keyframe_id": 5,
+      "seq": 70,
+      "reason": "change",
+      "change": 18.51,
+      "novelty": 19.49
+    }
+  ],
+  "descriptions": [
+    {
+      "keyframe_id": 1,
+      "trigger": "first",
+      "latency_ms": 3472.9,
+      "text": "The person is holding a blue cube. The person is holding a yellow object. The yellow object is a toy car. The toy car is yellow. The toy car is in front of the blue cube"
+    },
+    {
+      "keyframe_id": 2,
+      "trigger": "change",
+      "latency_ms": 979.3,
+      "text": "Person holding blue box and red cube."
+    },
+    {
+      "keyframe_id": 1,
+      "trigger": "keyframe",
+      "latency_ms": 4859.3,
+      "text": "A person is centered in front of a neutral wall behind a brown surface. They are depicted with a simple brown hair shape, a peach-colored head, and a blue rectangular torso facing forward."
+    },
+    {
+      "keyframe_id": 3,
+      "trigger": "change",
+      "latency_ms": 3144.8,
+      "text": "The person is holding a sign. The person is holding a red object. The person is holding a blue object. The person is holding a red object. The person is holding a white object. The"
+    },
+    {
+      "keyframe_id": 2,
+      "trigger": "keyframe",
+      "latency_ms": 6297.9,
+      "text": "A person with brown hair wears a blue shirt and sits behind a desk. A red mug sits on the desk to the right."
+    },
+    {
+      "keyframe_id": 4,
+      "trigger": "change",
+      "latency_ms": 1223.2,
+      "text": "Person holding something, blue cube, and text."
+    },
+    {
+      "keyframe_id": 5,
+      "trigger": "change",
+      "latency_ms": 1391.6,
+      "text": "Person holding a blue box and a hand with a hand icon."
+    },
+    {
+      "keyframe_id": 3,
+      "trigger": "keyframe",
+      "latency_ms": 8337.1,
+      "text": "A person with brown hair sits at a desk, partially obscured by a rectangular sign that reads \"OPEN 24\". A red mug sits on the desk to the right."
+    },
+    {
+      "keyframe_id": 5,
+      "trigger": "keyframe",
+      "latency_ms": 2590.7,
+      "text": "A person in a blue shirt with a black cap and brown hair is visible from the chest up against a grey wall. They raise their right hand with four fingers extended. A blue object rests on a brown table in the foreground."
+    }
+  ],
+  "last_vision_stats": {
+    "type": "VisionStats",
+    "t_ns": 456692906000000,
+    "frames_in": 80,
+    "stage_a_pass": 10,
+    "keyframes": 5,
+    "descriptions": 9,
+    "describe_errors": 0,
+    "rate_limited": 0,
+    "coalesced": 1,
+    "avg_filter_ms": 1.39
+  },
+  "n_turns": 1,
+  "expected_turns": 1,
+  "speculative_discards": 0,
+  "cancelled_generations": [],
+  "last_transport_stats": {
+    "type": "TransportStats",
+    "t_ns": 456692906000000,
+    "audio_frames": 1000,
+    "video_frames": 80,
+    "audio_gaps": 0,
+    "video_gaps": 0,
+    "out_of_order": 0,
+    "bytes_in": 1504805,
+    "outbound_dropped": 0,
+    "reconnects": 0,
+    "rtt_ms": null,
+    "audio_queue_depth": 0
+  }
+}

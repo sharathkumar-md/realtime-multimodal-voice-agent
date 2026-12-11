@@ -1,0 +1,1310 @@
+{
+  "barge_in": {
+    "interrupts": 6,
+    "interrupts_ok": 6,
+    "probes": 6,
+    "probes_ok": 6,
+    "probes_paused": 3,
+    "pause_ms": {
+      "n": 6,
+      "p50": 52.2,
+      "p90": 62.5,
+      "p99": 62.9,
+      "mean": 52.3,
+      "min": 41.9,
+      "max": 63.0,
+      "under_500ms": "100%",
+      "under_150ms": "100%"
+    },
+    "cancel_ms": {
+      "n": 6,
+      "p50": 130.8,
+      "p90": 139.8,
+      "p99": 142.8,
+      "mean": 133.0,
+      "min": 127.6,
+      "max": 143.1,
+      "under_500ms": "100%",
+      "under_150ms": "100%"
+    },
+    "rows": [
+      {
+        "kind": "blip",
+        "text": "Hm.",
+        "start_s": 6.0,
+        "paused": true,
+        "outcome": "resumed",
+        "pause_ms": 61.8,
+        "cancel_ms": null,
+        "heard_ms": null,
+        "ok": true
+      },
+      {
+        "kind": "noise",
+        "text": "<noise 400 ms>",
+        "start_s": 7.5,
+        "paused": false,
+        "outcome": null,
+        "pause_ms": null,
+        "cancel_ms": null,
+        "heard_ms": null,
+        "ok": true
+      },
+      {
+        "kind": "interrupt",
+        "text": "Wait, stop. What color is my shirt?",
+        "start_s": 10.0,
+        "paused": true,
+        "outcome": "cancelled",
+        "pause_ms": 61.9,
+        "cancel_ms": 129.3,
+        "heard_ms": 6328.0,
+        "ok": true
+      },
+      {
+        "kind": "interrupt",
+        "text": "Okay, thanks, that's enough.",
+        "start_s": 23.0,
+        "paused": true,
+        "outcome": "cancelled",
+        "pause_ms": 41.9,
+        "cancel_ms": 129.1,
+        "heard_ms": 2634.0,
+        "ok": true
+      },
+      {
+        "kind": "blip",
+        "text": "Hm.",
+        "start_s": 6.0,
+        "paused": true,
+        "outcome": "resumed",
+        "pause_ms": 62.6,
+        "cancel_ms": null,
+        "heard_ms": null,
+        "ok": true
+      },
+      {
+        "kind": "noise",
+        "text": "<noise 400 ms>",
+        "start_s": 7.5,
+        "paused": false,
+        "outcome": null,
+        "pause_ms": null,
+        "cancel_ms": null,
+        "heard_ms": null,
+        "ok": true
+      },
+      {
+        "kind": "interrupt",
+        "text": "Wait, stop. What color is my shirt?",
+        "start_s": 10.0,
+        "paused": true,
+        "outcome": "cancelled",
+        "pause_ms": 61.9,
+        "cancel_ms": 143.1,
+        "heard_ms": 6144.0,
+        "ok": true
+      },
+      {
+        "kind": "interrupt",
+        "text": "Okay, thanks, that's enough.",
+        "start_s": 23.0,
+        "paused": true,
+        "outcome": "cancelled",
+        "pause_ms": 42.5,
+        "cancel_ms": 127.6,
+        "heard_ms": 2617.0,
+        "ok": true
+      },
+      {
+        "kind": "blip",
+        "text": "Hm.",
+        "start_s": 6.0,
+        "paused": true,
+        "outcome": "resumed",
+        "pause_ms": 62.2,
+        "cancel_ms": null,
+        "heard_ms": null,
+        "ok": true
+      },
+      {
+        "kind": "noise",
+        "text": "<noise 400 ms>",
+        "start_s": 7.5,
+        "paused": false,
+        "outcome": null,
+        "pause_ms": null,
+        "cancel_ms": null,
+        "heard_ms": null,
+        "ok": true
+      },
+      {
+        "kind": "interrupt",
+        "text": "Wait, stop. What color is my shirt?",
+        "start_s": 10.0,
+        "paused": true,
+        "outcome": "cancelled",
+        "pause_ms": 63.0,
+        "cancel_ms": 136.4,
+        "heard_ms": 5948.0,
+        "ok": true
+      },
+      {
+        "kind": "interrupt",
+        "text": "Okay, thanks, that's enough.",
+        "start_s": 23.0,
+        "paused": true,
+        "outcome": "cancelled",
+        "pause_ms": 42.4,
+        "cancel_ms": 132.3,
+        "heard_ms": 2360.0,
+        "ok": true
+      }
+    ]
+  },
+  "generated": "2026-12-11 01:13:26",
+  "runs": 3,
+  "scenarios": [
+    "barge_in"
+  ],
+  "turns": 12,
+  "turns_without_audio": 0,
+  "ttfab_client": {
+    "n": 12,
+    "p50": 753.0,
+    "p90": 914.1,
+    "p99": 942.0,
+    "mean": 746.9,
+    "min": 489.1,
+    "max": 945.0,
+    "under_500ms": "8%"
+  },
+  "ttfab_server": {
+    "n": 12,
+    "p50": 750.5,
+    "p90": 917.9,
+    "p99": 949.5,
+    "mean": 747.3,
+    "min": 500.0,
+    "max": 953.0,
+    "under_500ms": "0%"
+  },
+  "breakdown": {
+    "commit_ms": {
+      "n": 12,
+      "p50": 328.0,
+      "p90": 328.9,
+      "p99": 355.7,
+      "mean": 321.7,
+      "min": 297.0,
+      "max": 359.0,
+      "under_500ms": "100%"
+    },
+    "spec_start_ms": {
+      "n": 12,
+      "p50": 273.5,
+      "p90": 281.9,
+      "p99": 308.7,
+      "mean": 268.1,
+      "min": 218.0,
+      "max": 312.0,
+      "under_500ms": "100%"
+    },
+    "llm_first_token_ms": {
+      "n": 12,
+      "p50": 602.0,
+      "p90": 746.9,
+      "p99": 763.4,
+      "mean": 589.8,
+      "min": 344.0,
+      "max": 765.0,
+      "under_500ms": "33%"
+    },
+    "first_phrase_ms": {
+      "n": 12,
+      "p50": 609.5,
+      "p90": 748.4,
+      "p99": 763.4,
+      "mean": 597.6,
+      "min": 360.0,
+      "max": 765.0,
+      "under_500ms": "25%"
+    },
+    "tts_first_audio_ms": {
+      "n": 12,
+      "p50": 750.5,
+      "p90": 917.9,
+      "p99": 949.5,
+      "mean": 746.1,
+      "min": 485.0,
+      "max": 953.0,
+      "under_500ms": "8%"
+    }
+  },
+  "accuracy": {
+    "scored": 3,
+    "correct": 3,
+    "pct": "100%"
+  },
+  "answers": [
+    {
+      "question": "Tell me a story about a brave little robot.",
+      "expect_any": [],
+      "answer": "Once, a small robot named Pip climbed a jagged cliff to rescue his best friend from a storm. He used his tiny claws to pull them both to safety, proving that size doesn't matter when you have a big heart.",
+      "correct": null,
+      "visual_sources": "",
+      "ttfab_client_ms": 489.1
+    },
+    {
+      "question": "Wait, stop. What color is my shirt?",
+      "expect_any": [
+        "blue"
+      ],
+      "answer": "Your shirt is blue.",
+      "correct": true,
+      "visual_sources": "live_image_failed,gemini:9.0s,gemini:12.3s",
+      "ttfab_client_ms": 865.9
+    },
+    {
+      "question": "Now tell me a fun fact about the ocean, in detail.",
+      "expect_any": [],
+      "answer": "Did you know that the ocean contains more than 200 million tons of gold, but it\u2019s spread out so thinly that you\u2019d need to sift through about 10,000 cubic meters of seawater to find just one gram of it? Scientists estimate that the total amount of gold dissolved in the oceans is roughly equivalent to the amount that has ever been mined on land, yet it remains locked in the water, making it essentially a vast, invisible treasure trove.",
+      "correct": null,
+      "visual_sources": "gemini:16.8s,gemini:20.0s",
+      "ttfab_client_ms": 615.8
+    },
+    {
+      "question": "Okay, thanks, that's enough.",
+      "expect_any": [],
+      "answer": "You're welcome!",
+      "correct": null,
+      "visual_sources": "gemini:21.4s,gemini:24.7s",
+      "ttfab_client_ms": 651.4
+    },
+    {
+      "question": "Tell me a story about a brave little robot.",
+      "expect_any": [],
+      "answer": "A brave little robot named Rix ventured into the dark forest, using its glowing sensors to guide lost creatures home, and when a storm threatened, it sheltered everyone inside its sturdy shell, proving that courage comes in all sizes.",
+      "correct": null,
+      "visual_sources": "",
+      "ttfab_client_ms": 669.5
+    },
+    {
+      "question": "Wait, stop. What color is my shirt?",
+      "expect_any": [
+        "blue"
+      ],
+      "answer": "Your shirt is blue.",
+      "correct": true,
+      "visual_sources": "gemini:12.3s",
+      "ttfab_client_ms": 836.4
+    },
+    {
+      "question": "Now tell me a fun fact about the ocean, in detail.",
+      "expect_any": [],
+      "answer": "The ocean covers more than 70 % of Earth\u2019s surface, and if you could line up all the waves from the Atlantic, Pacific, Indian, Southern, and Arctic oceans, they would stretch about 12 million kilometers\u2014long enough to circle the planet over 30 times.",
+      "correct": null,
+      "visual_sources": "gemini:13.8s,gemini:20.0s",
+      "ttfab_client_ms": 654.8
+    },
+    {
+      "question": "Okay, thanks, that's enough.",
+      "expect_any": [],
+      "answer": "Got it! Let me know if you need anything else.",
+      "correct": null,
+      "visual_sources": "gemini:18.4s,gemini:24.7s",
+      "ttfab_client_ms": 945.0
+    },
+    {
+      "question": "Tell me a story about a brave little robot.",
+      "expect_any": [],
+      "answer": "A brave little robot named Spark ventured into the dark forest, using its glowing sensor to guide lost creatures and outsmart the mischievous wind spirits, proving that courage can light even the darkest paths.",
+      "correct": null,
+      "visual_sources": "",
+      "ttfab_client_ms": 878.8
+    },
+    {
+      "question": "Wait, stop. What color is my shirt?",
+      "expect_any": [
+        "blue"
+      ],
+      "answer": "Your shirt is blue.",
+      "correct": true,
+      "visual_sources": "gemini:12.3s",
+      "ttfab_client_ms": 565.1
+    },
+    {
+      "question": "Now tell me a fun fact about the ocean, in detail.",
+      "expect_any": [],
+      "answer": "Did you know that the ocean contains more than 20,000 species of fish, yet scientists estimate that only about 25% of the ocean\u2019s biodiversity has been documented? The vast majority of marine life lives in the deep sea, where pressure is over 1,000 times that at the surface, and temperatures can hover just above freezing. In these extreme conditions, creatures like the giant squid, the anglerfish, and the deep\u2011sea hydrothermal vent shrimp have evolved unique adaptations\u2014bi",
+      "correct": null,
+      "visual_sources": "gemini:13.8s,gemini:20.0s",
+      "ttfab_client_ms": 918.0
+    },
+    {
+      "question": "Okay, thanks, that's enough.",
+      "expect_any": [],
+      "answer": "You\u2019re welcome!",
+      "correct": null,
+      "visual_sources": "gemini:7.7s,gemini:18.4s,gemini:24.7s",
+      "ttfab_client_ms": 873.0
+    }
+  ],
+  "cancelled": 6,
+  "raw_runs": [
+    {
+      "session_id": "53a04c8d04b2",
+      "barge_ins": [
+        {
+          "gen_id": 1,
+          "onset_seq": 303,
+          "onset_s": 6.06,
+          "label_start_s": 6.0,
+          "vad_fire_ms": 1.8,
+          "pause_ms": 61.8,
+          "server_ms": 0.0,
+          "outcome": "resumed",
+          "cancel_ms": null,
+          "heard_ms": null
+        },
+        {
+          "gen_id": 1,
+          "onset_seq": 503,
+          "onset_s": 10.06,
+          "label_start_s": 10.0,
+          "vad_fire_ms": 1.9,
+          "pause_ms": 61.9,
+          "server_ms": 0.0,
+          "outcome": "cancelled",
+          "cancel_ms": 129.3,
+          "heard_ms": 6328.0
+        },
+        {
+          "gen_id": 3,
+          "onset_seq": 1152,
+          "onset_s": 23.04,
+          "label_start_s": 23.0,
+          "vad_fire_ms": 1.9,
+          "pause_ms": 41.9,
+          "server_ms": 0.0,
+          "outcome": "cancelled",
+          "cancel_ms": 129.1,
+          "heard_ms": 2634.0
+        }
+      ],
+      "resumed_flags": [
+        false
+      ],
+      "turns": [
+        {
+          "utterance_id": 1,
+          "speech_ms": 2112,
+          "eot_detect_ms": 319.4,
+          "voiced_end_s": 3.18,
+          "boundary_err_ms": 10.0,
+          "transcript": "Tell me a story about a brave little robot.",
+          "reused_speculative": true,
+          "asr_after_commit_ms": 0.0,
+          "ttfab_client_ms": 489.1,
+          "ttfab_server_ms": 500.0,
+          "breakdown_ms": {
+            "spec_start_ms": 250.0,
+            "llm_first_token_ms": 344.0,
+            "first_phrase_ms": 360.0,
+            "tts_first_audio_ms": 485.0,
+            "commit_ms": 329.0
+          },
+          "llm_model": "qwen/qwen3.8-27b",
+          "visual_sources": "",
+          "answer": "Once, a small robot named Pip climbed a jagged cliff to rescue his best friend from a storm. He used his tiny claws to pull them both to safety, proving that size doesn't matter when you have a big heart.",
+          "answer_audio_s": 13.88
+        },
+        {
+          "utterance_id": 2,
+          "speech_ms": 2016,
+          "eot_detect_ms": 294.6,
+          "voiced_end_s": 12.04,
+          "boundary_err_ms": 10.0,
+          "transcript": "Wait, stop. What color is my shirt?",
+          "reused_speculative": true,
+          "asr_after_commit_ms": 0.0,
+          "ttfab_client_ms": 865.9,
+          "ttfab_server_ms": 859.0,
+          "breakdown_ms": {
+            "spec_start_ms": 218.0,
+            "llm_first_token_ms": 718.0,
+            "first_phrase_ms": 734.0,
+            "tts_first_audio_ms": 859.0,
+            "commit_ms": 297.0
+          },
+          "llm_model": "openai/gpt-oss-20b",
+          "visual_sources": "live_image_failed,gemini:9.0s,gemini:12.3s",
+          "answer": "Your shirt is blue.",
+          "answer_audio_s": 1.77
+        },
+        {
+          "utterance_id": 3,
+          "speech_ms": 2784,
+          "eot_detect_ms": 321.6,
+          "voiced_end_s": 19.78,
+          "boundary_err_ms": 60.0,
+          "transcript": "Now tell me a fun fact about the ocean in detail.",
+          "reused_speculative": true,
+          "asr_after_commit_ms": 0.0,
+          "ttfab_client_ms": 615.8,
+          "ttfab_server_ms": 610.0,
+          "breakdown_ms": {
+            "spec_start_ms": 266.0,
+            "llm_first_token_ms": 422.0,
+            "first_phrase_ms": 422.0,
+            "tts_first_audio_ms": 610.0,
+            "commit_ms": 313.0
+          },
+          "llm_model": "openai/gpt-oss-20b",
+          "visual_sources": "gemini:16.8s,gemini:20.0s",
+          "answer": "Did you know that the ocean contains more than 200 million tons of gold, but it\u2019s spread out so thinly that you\u2019d need to sift through about 10,000 cubic meters of seawater to find just one gram of it? Scientists estimate that the total amount of gold dissolved in the oceans is roughly equivalent to the amount that has ever been mined on land, yet it remains locked in the water, making it essentially a vast, invisible treasure trove.",
+          "answer_audio_s": 29.85
+        },
+        {
+          "utterance_id": 4,
+          "speech_ms": 1408,
+          "eot_detect_ms": 331.7,
+          "voiced_end_s": 24.42,
+          "boundary_err_ms": 10.0,
+          "transcript": "Okay, thanks, that's enough.",
+          "reused_speculative": true,
+          "asr_after_commit_ms": 0.0,
+          "ttfab_client_ms": 651.4,
+          "ttfab_server_ms": 641.0,
+          "breakdown_ms": {
+            "spec_start_ms": 266.0,
+            "llm_first_token_ms": 484.0,
+            "first_phrase_ms": 500.0,
+            "tts_first_audio_ms": 641.0,
+            "commit_ms": 328.0
+          },
+          "llm_model": "openai/gpt-oss-20b",
+          "visual_sources": "gemini:21.4s,gemini:24.7s",
+          "answer": "You're welcome!",
+          "answer_audio_s": 1.55
+        }
+      ],
+      "keyframes": [
+        {
+          "keyframe_id": 1,
+          "seq": 1,
+          "reason": "first",
+          "change": 255.0,
+          "novelty": 255.0
+        },
+        {
+          "keyframe_id": 2,
+          "seq": 14,
+          "reason": "change",
+          "change": 60.17,
+          "novelty": 60.02
+        },
+        {
+          "keyframe_id": 3,
+          "seq": 26,
+          "reason": "change",
+          "change": 42.6,
+          "novelty": 42.76
+        },
+        {
+          "keyframe_id": 4,
+          "seq": 50,
+          "reason": "change",
+          "change": 49.87,
+          "novelty": 30.9
+        },
+        {
+          "keyframe_id": 5,
+          "seq": 69,
+          "reason": "speech_start",
+          "change": 0.0,
+          "novelty": 0.0
+        }
+      ],
+      "descriptions": [
+        {
+          "keyframe_id": 1,
+          "trigger": "keyframe",
+          "latency_ms": 3904.4,
+          "text": "A person is shown from the chest up, positioned centrally against a plain background and behind a brown surface. They wear a blue shirt. Their head is peach-colored with brown hair on top."
+        },
+        {
+          "keyframe_id": 2,
+          "trigger": "keyframe",
+          "latency_ms": 7224.3,
+          "text": "A person sits behind a blue surface, facing forward against a plain wall above a brown table. They wear brown hair. A red mug sits on the table to their right."
+        },
+        {
+          "keyframe_id": 5,
+          "trigger": "speech_start",
+          "latency_ms": 4722.2,
+          "text": "A person with dark hair and a blue shirt sits facing forward. They raise their right hand, holding up four fingers, positioned above a blue object on the desk."
+        }
+      ],
+      "last_vision_stats": {
+        "type": "VisionStats",
+        "t_ns": 463518093000000,
+        "frames_in": 80,
+        "stage_a_pass": 10,
+        "keyframes": 5,
+        "descriptions": 3,
+        "describe_errors": 1,
+        "rate_limited": 0,
+        "coalesced": 1,
+        "avg_filter_ms": 1.31
+      },
+      "n_turns": 4,
+      "expected_turns": 4,
+      "speculative_discards": 2,
+      "cancelled_generations": [
+        {
+          "gen_id": 1,
+          "reason": "barge_in"
+        },
+        {
+          "gen_id": 3,
+          "reason": "barge_in"
+        }
+      ],
+      "last_transport_stats": {
+        "type": "TransportStats",
+        "t_ns": 463518093000000,
+        "audio_frames": 1700,
+        "video_frames": 80,
+        "audio_gaps": 0,
+        "video_gaps": 0,
+        "out_of_order": 0,
+        "bytes_in": 1952805,
+        "outbound_dropped": 0,
+        "reconnects": 0,
+        "rtt_ms": null,
+        "audio_queue_depth": 0
+      },
+      "scenario": "barge_in",
+      "video": "desk_scene",
+      "barge_in_scores": [
+        {
+          "kind": "blip",
+          "text": "Hm.",
+          "start_s": 6.0,
+          "paused": true,
+          "outcome": "resumed",
+          "pause_ms": 61.8,
+          "cancel_ms": null,
+          "heard_ms": null,
+          "ok": true
+        },
+        {
+          "kind": "noise",
+          "text": "<noise 400 ms>",
+          "start_s": 7.5,
+          "paused": false,
+          "outcome": null,
+          "pause_ms": null,
+          "cancel_ms": null,
+          "heard_ms": null,
+          "ok": true
+        },
+        {
+          "kind": "interrupt",
+          "text": "Wait, stop. What color is my shirt?",
+          "start_s": 10.0,
+          "paused": true,
+          "outcome": "cancelled",
+          "pause_ms": 61.9,
+          "cancel_ms": 129.3,
+          "heard_ms": 6328.0,
+          "ok": true
+        },
+        {
+          "kind": "interrupt",
+          "text": "Okay, thanks, that's enough.",
+          "start_s": 23.0,
+          "paused": true,
+          "outcome": "cancelled",
+          "pause_ms": 41.9,
+          "cancel_ms": 129.1,
+          "heard_ms": 2634.0,
+          "ok": true
+        }
+      ],
+      "answers": [
+        {
+          "question": "Tell me a story about a brave little robot.",
+          "expect_any": [],
+          "answer": "Once, a small robot named Pip climbed a jagged cliff to rescue his best friend from a storm. He used his tiny claws to pull them both to safety, proving that size doesn't matter when you have a big heart.",
+          "correct": null,
+          "visual_sources": "",
+          "ttfab_client_ms": 489.1
+        },
+        {
+          "question": "Wait, stop. What color is my shirt?",
+          "expect_any": [
+            "blue"
+          ],
+          "answer": "Your shirt is blue.",
+          "correct": true,
+          "visual_sources": "live_image_failed,gemini:9.0s,gemini:12.3s",
+          "ttfab_client_ms": 865.9
+        },
+        {
+          "question": "Now tell me a fun fact about the ocean, in detail.",
+          "expect_any": [],
+          "answer": "Did you know that the ocean contains more than 200 million tons of gold, but it\u2019s spread out so thinly that you\u2019d need to sift through about 10,000 cubic meters of seawater to find just one gram of it? Scientists estimate that the total amount of gold dissolved in the oceans is roughly equivalent to the amount that has ever been mined on land, yet it remains locked in the water, making it essentially a vast, invisible treasure trove.",
+          "correct": null,
+          "visual_sources": "gemini:16.8s,gemini:20.0s",
+          "ttfab_client_ms": 615.8
+        },
+        {
+          "question": "Okay, thanks, that's enough.",
+          "expect_any": [],
+          "answer": "You're welcome!",
+          "correct": null,
+          "visual_sources": "gemini:21.4s,gemini:24.7s",
+          "ttfab_client_ms": 651.4
+        }
+      ]
+    },
+    {
+      "session_id": "dc9ba99c8fe9",
+      "barge_ins": [
+        {
+          "gen_id": 1,
+          "onset_seq": 303,
+          "onset_s": 6.06,
+          "label_start_s": 6.0,
+          "vad_fire_ms": 2.6,
+          "pause_ms": 62.6,
+          "server_ms": 0.0,
+          "outcome": "resumed",
+          "cancel_ms": null,
+          "heard_ms": null
+        },
+        {
+          "gen_id": 1,
+          "onset_seq": 503,
+          "onset_s": 10.06,
+          "label_start_s": 10.0,
+          "vad_fire_ms": 1.9,
+          "pause_ms": 61.9,
+          "server_ms": 0.0,
+          "outcome": "cancelled",
+          "cancel_ms": 143.1,
+          "heard_ms": 6144.0
+        },
+        {
+          "gen_id": 3,
+          "onset_seq": 1152,
+          "onset_s": 23.04,
+          "label_start_s": 23.0,
+          "vad_fire_ms": 2.5,
+          "pause_ms": 42.5,
+          "server_ms": 0.0,
+          "outcome": "cancelled",
+          "cancel_ms": 127.6,
+          "heard_ms": 2617.0
+        }
+      ],
+      "resumed_flags": [
+        false
+      ],
+      "turns": [
+        {
+          "utterance_id": 1,
+          "speech_ms": 2112,
+          "eot_detect_ms": 321.6,
+          "voiced_end_s": 3.18,
+          "boundary_err_ms": 10.0,
+          "transcript": "Tell me a story about a brave little robot.",
+          "reused_speculative": true,
+          "asr_after_commit_ms": 0.0,
+          "ttfab_client_ms": 669.5,
+          "ttfab_server_ms": 657.0,
+          "breakdown_ms": {
+            "spec_start_ms": 282.0,
+            "llm_first_token_ms": 532.0,
+            "first_phrase_ms": 532.0,
+            "tts_first_audio_ms": 657.0,
+            "commit_ms": 313.0
+          },
+          "llm_model": "openai/gpt-oss-20b",
+          "visual_sources": "",
+          "answer": "A brave little robot named Rix ventured into the dark forest, using its glowing sensors to guide lost creatures home, and when a storm threatened, it sheltered everyone inside its sturdy shell, proving that courage comes in all sizes.",
+          "answer_audio_s": 15.8
+        },
+        {
+          "utterance_id": 2,
+          "speech_ms": 2016,
+          "eot_detect_ms": 286.5,
+          "voiced_end_s": 12.04,
+          "boundary_err_ms": 10.0,
+          "transcript": "Wait, stop. What color is my shirt?",
+          "reused_speculative": true,
+          "asr_after_commit_ms": 0.0,
+          "ttfab_client_ms": 836.4,
+          "ttfab_server_ms": 844.0,
+          "breakdown_ms": {
+            "spec_start_ms": 234.0,
+            "llm_first_token_ms": 672.0,
+            "first_phrase_ms": 687.0,
+            "tts_first_audio_ms": 844.0,
+            "commit_ms": 297.0
+          },
+          "llm_model": "openai/gpt-oss-20b",
+          "visual_sources": "gemini:12.3s",
+          "answer": "Your shirt is blue.",
+          "answer_audio_s": 1.77
+        },
+        {
+          "utterance_id": 3,
+          "speech_ms": 2784,
+          "eot_detect_ms": 321.4,
+          "voiced_end_s": 19.78,
+          "boundary_err_ms": 60.0,
+          "transcript": "Now tell me a fun fact about the ocean in detail.",
+          "reused_speculative": true,
+          "asr_after_commit_ms": 0.0,
+          "ttfab_client_ms": 654.8,
+          "ttfab_server_ms": 656.0,
+          "breakdown_ms": {
+            "spec_start_ms": 281.0,
+            "llm_first_token_ms": 516.0,
+            "first_phrase_ms": 516.0,
+            "tts_first_audio_ms": 656.0,
+            "commit_ms": 328.0
+          },
+          "llm_model": "openai/gpt-oss-20b",
+          "visual_sources": "gemini:13.8s,gemini:20.0s",
+          "answer": "The ocean covers more than 70 % of Earth\u2019s surface, and if you could line up all the waves from the Atlantic, Pacific, Indian, Southern, and Arctic oceans, they would stretch about 12 million kilometers\u2014long enough to circle the planet over 30 times.",
+          "answer_audio_s": 17.65
+        },
+        {
+          "utterance_id": 4,
+          "speech_ms": 1408,
+          "eot_detect_ms": 350.0,
+          "voiced_end_s": 24.42,
+          "boundary_err_ms": 10.0,
+          "transcript": "Okay, thanks, that's enough.",
+          "reused_speculative": true,
+          "asr_after_commit_ms": 0.0,
+          "ttfab_client_ms": 945.0,
+          "ttfab_server_ms": 953.0,
+          "breakdown_ms": {
+            "spec_start_ms": 312.0,
+            "llm_first_token_ms": 765.0,
+            "first_phrase_ms": 765.0,
+            "tts_first_audio_ms": 953.0,
+            "commit_ms": 359.0
+          },
+          "llm_model": "openai/gpt-oss-20b",
+          "visual_sources": "gemini:18.4s,gemini:24.7s",
+          "answer": "Got it! Let me know if you need anything else.",
+          "answer_audio_s": 3.6
+        }
+      ],
+      "keyframes": [
+        {
+          "keyframe_id": 1,
+          "seq": 1,
+          "reason": "first",
+          "change": 255.0,
+          "novelty": 255.0
+        },
+        {
+          "keyframe_id": 2,
+          "seq": 14,
+          "reason": "change",
+          "change": 60.17,
+          "novelty": 60.02
+        },
+        {
+          "keyframe_id": 3,
+          "seq": 26,
+          "reason": "change",
+          "change": 42.6,
+          "novelty": 42.76
+        },
+        {
+          "keyframe_id": 4,
+          "seq": 50,
+          "reason": "change",
+          "change": 49.87,
+          "novelty": 30.9
+        },
+        {
+          "keyframe_id": 5,
+          "seq": 69,
+          "reason": "speech_start",
+          "change": 0.0,
+          "novelty": 0.0
+        }
+      ],
+      "descriptions": [
+        {
+          "keyframe_id": 1,
+          "trigger": "keyframe",
+          "latency_ms": 9830.1,
+          "text": "A minimalist graphic shows a person from behind against a gray background. They have a brown head, dark hair, and a blue shirt, seated at a brown table."
+        },
+        {
+          "keyframe_id": 3,
+          "trigger": "keyframe",
+          "latency_ms": 8319.1,
+          "text": "A cartoon person with brown hair wears a blue shirt at a brown desk next to a red mug. They hold a white sign reading \"OPEN 24\" in front of their face."
+        },
+        {
+          "keyframe_id": 5,
+          "trigger": "speech_start",
+          "latency_ms": 8588.4,
+          "text": "A person in a blue shirt sits facing forward, with their left hand raised, showing four fingers. A blue box with a grey top rests on the table to their right."
+        }
+      ],
+      "last_vision_stats": {
+        "type": "VisionStats",
+        "t_ns": 463562093000000,
+        "frames_in": 80,
+        "stage_a_pass": 10,
+        "keyframes": 5,
+        "descriptions": 3,
+        "describe_errors": 1,
+        "rate_limited": 0,
+        "coalesced": 2,
+        "avg_filter_ms": 1.35
+      },
+      "n_turns": 4,
+      "expected_turns": 4,
+      "speculative_discards": 2,
+      "cancelled_generations": [
+        {
+          "gen_id": 1,
+          "reason": "barge_in"
+        },
+        {
+          "gen_id": 3,
+          "reason": "barge_in"
+        }
+      ],
+      "last_transport_stats": {
+        "type": "TransportStats",
+        "t_ns": 463562093000000,
+        "audio_frames": 1700,
+        "video_frames": 80,
+        "audio_gaps": 0,
+        "video_gaps": 0,
+        "out_of_order": 0,
+        "bytes_in": 1952805,
+        "outbound_dropped": 0,
+        "reconnects": 0,
+        "rtt_ms": null,
+        "audio_queue_depth": 0
+      },
+      "scenario": "barge_in",
+      "video": "desk_scene",
+      "barge_in_scores": [
+        {
+          "kind": "blip",
+          "text": "Hm.",
+          "start_s": 6.0,
+          "paused": true,
+          "outcome": "resumed",
+          "pause_ms": 62.6,
+          "cancel_ms": null,
+          "heard_ms": null,
+          "ok": true
+        },
+        {
+          "kind": "noise",
+          "text": "<noise 400 ms>",
+          "start_s": 7.5,
+          "paused": false,
+          "outcome": null,
+          "pause_ms": null,
+          "cancel_ms": null,
+          "heard_ms": null,
+          "ok": true
+        },
+        {
+          "kind": "interrupt",
+          "text": "Wait, stop. What color is my shirt?",
+          "start_s": 10.0,
+          "paused": true,
+          "outcome": "cancelled",
+          "pause_ms": 61.9,
+          "cancel_ms": 143.1,
+          "heard_ms": 6144.0,
+          "ok": true
+        },
+        {
+          "kind": "interrupt",
+          "text": "Okay, thanks, that's enough.",
+          "start_s": 23.0,
+          "paused": true,
+          "outcome": "cancelled",
+          "pause_ms": 42.5,
+          "cancel_ms": 127.6,
+          "heard_ms": 2617.0,
+          "ok": true
+        }
+      ],
+      "answers": [
+        {
+          "question": "Tell me a story about a brave little robot.",
+          "expect_any": [],
+          "answer": "A brave little robot named Rix ventured into the dark forest, using its glowing sensors to guide lost creatures home, and when a storm threatened, it sheltered everyone inside its sturdy shell, proving that courage comes in all sizes.",
+          "correct": null,
+          "visual_sources": "",
+          "ttfab_client_ms": 669.5
+        },
+        {
+          "question": "Wait, stop. What color is my shirt?",
+          "expect_any": [
+            "blue"
+          ],
+          "answer": "Your shirt is blue.",
+          "correct": true,
+          "visual_sources": "gemini:12.3s",
+          "ttfab_client_ms": 836.4
+        },
+        {
+          "question": "Now tell me a fun fact about the ocean, in detail.",
+          "expect_any": [],
+          "answer": "The ocean covers more than 70 % of Earth\u2019s surface, and if you could line up all the waves from the Atlantic, Pacific, Indian, Southern, and Arctic oceans, they would stretch about 12 million kilometers\u2014long enough to circle the planet over 30 times.",
+          "correct": null,
+          "visual_sources": "gemini:13.8s,gemini:20.0s",
+          "ttfab_client_ms": 654.8
+        },
+        {
+          "question": "Okay, thanks, that's enough.",
+          "expect_any": [],
+          "answer": "Got it! Let me know if you need anything else.",
+          "correct": null,
+          "visual_sources": "gemini:18.4s,gemini:24.7s",
+          "ttfab_client_ms": 945.0
+        }
+      ]
+    },
+    {
+      "session_id": "6c2ff61df23b",
+      "barge_ins": [
+        {
+          "gen_id": 1,
+          "onset_seq": 303,
+          "onset_s": 6.06,
+          "label_start_s": 6.0,
+          "vad_fire_ms": 2.2,
+          "pause_ms": 62.2,
+          "server_ms": 0.0,
+          "outcome": "resumed",
+          "cancel_ms": null,
+          "heard_ms": null
+        },
+        {
+          "gen_id": 1,
+          "onset_seq": 503,
+          "onset_s": 10.06,
+          "label_start_s": 10.0,
+          "vad_fire_ms": 3.0,
+          "pause_ms": 63.0,
+          "server_ms": 0.0,
+          "outcome": "cancelled",
+          "cancel_ms": 136.4,
+          "heard_ms": 5948.0
+        },
+        {
+          "gen_id": 3,
+          "onset_seq": 1152,
+          "onset_s": 23.04,
+          "label_start_s": 23.0,
+          "vad_fire_ms": 2.4,
+          "pause_ms": 42.4,
+          "server_ms": 0.0,
+          "outcome": "cancelled",
+          "cancel_ms": 132.3,
+          "heard_ms": 2360.0
+        }
+      ],
+      "resumed_flags": [
+        false
+      ],
+      "turns": [
+        {
+          "utterance_id": 1,
+          "speech_ms": 2112,
+          "eot_detect_ms": 303.7,
+          "voiced_end_s": 3.18,
+          "boundary_err_ms": 10.0,
+          "transcript": "Tell me a story about a brave little robot.",
+          "reused_speculative": true,
+          "asr_after_commit_ms": 0.0,
+          "ttfab_client_ms": 878.8,
+          "ttfab_server_ms": 890.0,
+          "breakdown_ms": {
+            "spec_start_ms": 281.0,
+            "llm_first_token_ms": 719.0,
+            "first_phrase_ms": 734.0,
+            "tts_first_audio_ms": 890.0,
+            "commit_ms": 312.0
+          },
+          "llm_model": "openai/gpt-oss-20b",
+          "visual_sources": "",
+          "answer": "A brave little robot named Spark ventured into the dark forest, using its glowing sensor to guide lost creatures and outsmart the mischievous wind spirits, proving that courage can light even the darkest paths.",
+          "answer_audio_s": 14.55
+        },
+        {
+          "utterance_id": 2,
+          "speech_ms": 2016,
+          "eot_detect_ms": 325.2,
+          "voiced_end_s": 12.04,
+          "boundary_err_ms": 10.0,
+          "transcript": "Wait, stop. What color is my shirt?",
+          "reused_speculative": true,
+          "asr_after_commit_ms": 0.0,
+          "ttfab_client_ms": 565.1,
+          "ttfab_server_ms": 562.0,
+          "breakdown_ms": {
+            "spec_start_ms": 265.0,
+            "llm_first_token_ms": 437.0,
+            "first_phrase_ms": 437.0,
+            "tts_first_audio_ms": 562.0,
+            "commit_ms": 328.0
+          },
+          "llm_model": "openai/gpt-oss-20b",
+          "visual_sources": "gemini:12.3s",
+          "answer": "Your shirt is blue.",
+          "answer_audio_s": 1.77
+        },
+        {
+          "utterance_id": 3,
+          "speech_ms": 2784,
+          "eot_detect_ms": 326.1,
+          "voiced_end_s": 19.78,
+          "boundary_err_ms": 60.0,
+          "transcript": "Now tell me a fun fact about the ocean in detail.",
+          "reused_speculative": true,
+          "asr_after_commit_ms": 0.0,
+          "ttfab_client_ms": 918.0,
+          "ttfab_server_ms": 921.0,
+          "breakdown_ms": {
+            "spec_start_ms": 281.0,
+            "llm_first_token_ms": 718.0,
+            "first_phrase_ms": 734.0,
+            "tts_first_audio_ms": 921.0,
+            "commit_ms": 328.0
+          },
+          "llm_model": "openai/gpt-oss-20b",
+          "visual_sources": "gemini:13.8s,gemini:20.0s",
+          "answer": "Did you know that the ocean contains more than 20,000 species of fish, yet scientists estimate that only about 25% of the ocean\u2019s biodiversity has been documented? The vast majority of marine life lives in the deep sea, where pressure is over 1,000 times that at the surface, and temperatures can hover just above freezing. In these extreme conditions, creatures like the giant squid, the anglerfish, and the deep\u2011sea hydrothermal vent shrimp have evolved unique adaptations\u2014bi",
+          "answer_audio_s": 33.95
+        },
+        {
+          "utterance_id": 4,
+          "speech_ms": 1408,
+          "eot_detect_ms": 325.2,
+          "voiced_end_s": 24.42,
+          "boundary_err_ms": 10.0,
+          "transcript": "Okay, thanks, that's enough.",
+          "reused_speculative": true,
+          "asr_after_commit_ms": 0.0,
+          "ttfab_client_ms": 873.0,
+          "ttfab_server_ms": 875.0,
+          "breakdown_ms": {
+            "spec_start_ms": 281.0,
+            "llm_first_token_ms": 750.0,
+            "first_phrase_ms": 750.0,
+            "tts_first_audio_ms": 875.0,
+            "commit_ms": 328.0
+          },
+          "llm_model": "openai/gpt-oss-20b",
+          "visual_sources": "gemini:7.7s,gemini:18.4s,gemini:24.7s",
+          "answer": "You\u2019re welcome!",
+          "answer_audio_s": 1.55
+        }
+      ],
+      "keyframes": [
+        {
+          "keyframe_id": 1,
+          "seq": 1,
+          "reason": "first",
+          "change": 255.0,
+          "novelty": 255.0
+        },
+        {
+          "keyframe_id": 2,
+          "seq": 14,
+          "reason": "change",
+          "change": 60.17,
+          "novelty": 60.02
+        },
+        {
+          "keyframe_id": 3,
+          "seq": 26,
+          "reason": "change",
+          "change": 42.6,
+          "novelty": 42.76
+        },
+        {
+          "keyframe_id": 4,
+          "seq": 50,
+          "reason": "change",
+          "change": 49.87,
+          "novelty": 30.9
+        },
+        {
+          "keyframe_id": 5,
+          "seq": 69,
+          "reason": "speech_start",
+          "change": 0.0,
+          "novelty": 0.0
+        }
+      ],
+      "descriptions": [
+        {
+          "keyframe_id": 1,
+          "trigger": "keyframe",
+          "latency_ms": 9543.3,
+          "text": "A person wearing a blue shirt is positioned against a plain wall, seen from behind or as a simplified avatar. Only their back, shoulders, and the top of their head with dark hair are visible."
+        },
+        {
+          "keyframe_id": 3,
+          "trigger": "keyframe",
+          "latency_ms": 3943.7,
+          "text": "A person with brown hair and a blue shirt sits at a desk, partially obscured by a rectangular sign reading \"OPEN 24\". A red mug sits to the right on the desk."
+        },
+        {
+          "keyframe_id": 5,
+          "trigger": "speech_start",
+          "latency_ms": 1090.2,
+          "text": "A minimalist graphic depicts a person in a blue shirt with brown hair and a tan head, sitting at a brown table. Their left arm is raised with three fingers up, next to a small blue and white object."
+        }
+      ],
+      "last_vision_stats": {
+        "type": "VisionStats",
+        "t_ns": 463606156000000,
+        "frames_in": 80,
+        "stage_a_pass": 10,
+        "keyframes": 5,
+        "descriptions": 3,
+        "describe_errors": 1,
+        "rate_limited": 0,
+        "coalesced": 1,
+        "avg_filter_ms": 1.4
+      },
+      "n_turns": 4,
+      "expected_turns": 4,
+      "speculative_discards": 2,
+      "cancelled_generations": [
+        {
+          "gen_id": 1,
+          "reason": "barge_in"
+        },
+        {
+          "gen_id": 3,
+          "reason": "barge_in"
+        }
+      ],
+      "last_transport_stats": {
+        "type": "TransportStats",
+        "t_ns": 463606156000000,
+        "audio_frames": 1700,
+        "video_frames": 80,
+        "audio_gaps": 0,
+        "video_gaps": 0,
+        "out_of_order": 0,
+        "bytes_in": 1952805,
+        "outbound_dropped": 0,
+        "reconnects": 0,
+        "rtt_ms": null,
+        "audio_queue_depth": 0
+      },
+      "scenario": "barge_in",
+      "video": "desk_scene",
+      "barge_in_scores": [
+        {
+          "kind": "blip",
+          "text": "Hm.",
+          "start_s": 6.0,
+          "paused": true,
+          "outcome": "resumed",
+          "pause_ms": 62.2,
+          "cancel_ms": null,
+          "heard_ms": null,
+          "ok": true
+        },
+        {
+          "kind": "noise",
+          "text": "<noise 400 ms>",
+          "start_s": 7.5,
+          "paused": false,
+          "outcome": null,
+          "pause_ms": null,
+          "cancel_ms": null,
+          "heard_ms": null,
+          "ok": true
+        },
+        {
+          "kind": "interrupt",
+          "text": "Wait, stop. What color is my shirt?",
+          "start_s": 10.0,
+          "paused": true,
+          "outcome": "cancelled",
+          "pause_ms": 63.0,
+          "cancel_ms": 136.4,
+          "heard_ms": 5948.0,
+          "ok": true
+        },
+        {
+          "kind": "interrupt",
+          "text": "Okay, thanks, that's enough.",
+          "start_s": 23.0,
+          "paused": true,
+          "outcome": "cancelled",
+          "pause_ms": 42.4,
+          "cancel_ms": 132.3,
+          "heard_ms": 2360.0,
+          "ok": true
+        }
+      ],
+      "answers": [
+        {
+          "question": "Tell me a story about a brave little robot.",
+          "expect_any": [],
+          "answer": "A brave little robot named Spark ventured into the dark forest, using its glowing sensor to guide lost creatures and outsmart the mischievous wind spirits, proving that courage can light even the darkest paths.",
+          "correct": null,
+          "visual_sources": "",
+          "ttfab_client_ms": 878.8
+        },
+        {
+          "question": "Wait, stop. What color is my shirt?",
+          "expect_any": [
+            "blue"
+          ],
+          "answer": "Your shirt is blue.",
+          "correct": true,
+          "visual_sources": "gemini:12.3s",
+          "ttfab_client_ms": 565.1
+        },
+        {
+          "question": "Now tell me a fun fact about the ocean, in detail.",
+          "expect_any": [],
+          "answer": "Did you know that the ocean contains more than 20,000 species of fish, yet scientists estimate that only about 25% of the ocean\u2019s biodiversity has been documented? The vast majority of marine life lives in the deep sea, where pressure is over 1,000 times that at the surface, and temperatures can hover just above freezing. In these extreme conditions, creatures like the giant squid, the anglerfish, and the deep\u2011sea hydrothermal vent shrimp have evolved unique adaptations\u2014bi",
+          "correct": null,
+          "visual_sources": "gemini:13.8s,gemini:20.0s",
+          "ttfab_client_ms": 918.0
+        },
+        {
+          "question": "Okay, thanks, that's enough.",
+          "expect_any": [],
+          "answer": "You\u2019re welcome!",
+          "correct": null,
+          "visual_sources": "gemini:7.7s,gemini:18.4s,gemini:24.7s",
+          "ttfab_client_ms": 873.0
+        }
+      ]
+    }
+  ]
+}

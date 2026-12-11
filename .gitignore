@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+logs/
+reports/*.json
+models_cache/
+# challenge specification (third-party document; don't republish)
+*.pdf
+*.bak*
+.pytest_cache/

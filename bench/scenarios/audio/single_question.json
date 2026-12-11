@@ -1,0 +1,14 @@
+{
+  "name": "single_question",
+  "sample_rate": 16000,
+  "duration_s": 4.11,
+  "noise_dbfs": null,
+  "speech_segments": [
+    {
+      "text": "What am I holding up to the camera right now?",
+      "start_s": 0.6,
+      "end_s": 2.61
+    }
+  ],
+  "expected_turns": 1
+}

@@ -1,0 +1,470 @@
+{
+  "scenario": "desk_scene",
+  "thresholds": {
+    "change": 12.0,
+    "novelty": 15.0,
+    "stable": 8.0,
+    "max_unstable_s": 1.0
+  },
+  "filter_cost_ms": {
+    "avg": 1.1,
+    "max": 20.92
+  },
+  "keyframes": [
+    {
+      "frame": 0,
+      "t": 0.0,
+      "reason": "first",
+      "change": 255.0,
+      "novelty": 255.0
+    },
+    {
+      "frame": 13,
+      "t": 3.25,
+      "reason": "change",
+      "change": 60.17,
+      "novelty": 60.02
+    },
+    {
+      "frame": 25,
+      "t": 6.25,
+      "reason": "change",
+      "change": 42.6,
+      "novelty": 42.76
+    },
+    {
+      "frame": 49,
+      "t": 12.25,
+      "reason": "change",
+      "change": 49.87,
+      "novelty": 30.9
+    },
+    {
+      "frame": 69,
+      "t": 17.25,
+      "reason": "change",
+      "change": 18.51,
+      "novelty": 19.49
+    }
+  ],
+  "score": {
+    "change_recall": 1.0,
+    "nuisance_rejected": "2/2",
+    "false_keyframes": 0,
+    "keyframes_total": 5,
+    "mean_capture_latency_s": 0.25,
+    "per_event": [
+      {
+        "t": 3.0,
+        "kind": "new",
+        "ok": true,
+        "latency_s": 0.25
+      },
+      {
+        "t": 6.0,
+        "kind": "new",
+        "ok": true,
+        "latency_s": 0.25
+      },
+      {
+        "t": 9.0,
+        "kind": "revisit",
+        "ok": true,
+        "latency_s": null
+      },
+      {
+        "t": 12.0,
+        "kind": "new",
+        "ok": true,
+        "latency_s": 0.25
+      },
+      {
+        "t": 15.0,
+        "kind": "illumination",
+        "ok": true,
+        "latency_s": null
+      },
+      {
+        "t": 17.0,
+        "kind": "new",
+        "ok": true,
+        "latency_s": 0.25
+      }
+    ]
+  },
+  "compute": {
+    "frames_decoded": 80,
+    "frames_to_stage_b": 10,
+    "vlm_calls": {
+      "every_frame": 80,
+      "fixed_1fps": 20,
+      "ours": 5
+    },
+    "image_tokens": {
+      "every_frame": 20640,
+      "fixed_1fps": 5160,
+      "ours": 1290
+    },
+    "reduction_vs_every_frame": "93.8%",
+    "reduction_vs_1fps": "75.0%",
+    "worst_case_capture_latency_s": {
+      "fixed_1fps": 1.0,
+      "ours": 0.25
+    },
+    "per_turn_prompt_tokens": {
+      "latest_image_plus_2_keyframes": 774,
+      "ours_3_text_descriptions": 210
+    }
+  },
+  "ablation_stage_a_only": {
+    "score": {
+      "change_recall": 1.0,
+      "nuisance_rejected": "1/2",
+      "false_keyframes": 1,
+      "keyframes_total": 6,
+      "mean_capture_latency_s": 0.25,
+      "per_event": [
+        {
+          "t": 3.0,
+          "kind": "new",
+          "ok": true,
+          "latency_s": 0.25
+        },
+        {
+          "t": 6.0,
+          "kind": "new",
+          "ok": true,
+          "latency_s": 0.25
+        },
+        {
+          "t": 9.0,
+          "kind": "revisit",
+          "ok": false,
+          "latency_s": null
+        },
+        {
+          "t": 12.0,
+          "kind": "new",
+          "ok": true,
+          "latency_s": 0.25
+        },
+        {
+          "t": 15.0,
+          "kind": "illumination",
+          "ok": true,
+          "latency_s": null
+        },
+        {
+          "t": 17.0,
+          "kind": "new",
+          "ok": true,
+          "latency_s": 0.25
+        }
+      ]
+    },
+    "keyframes": 6
+  },
+  "ablation_no_stability_wait": {
+    "score": {
+      "change_recall": 1.0,
+      "nuisance_rejected": "2/2",
+      "false_keyframes": 0,
+      "keyframes_total": 5,
+      "mean_capture_latency_s": 0.0,
+      "per_event": [
+        {
+          "t": 3.0,
+          "kind": "new",
+          "ok": true,
+          "latency_s": 0.0
+        },
+        {
+          "t": 6.0,
+          "kind": "new",
+          "ok": true,
+          "latency_s": 0.0
+        },
+        {
+          "t": 9.0,
+          "kind": "revisit",
+          "ok": true,
+          "latency_s": null
+        },
+        {
+          "t": 12.0,
+          "kind": "new",
+          "ok": true,
+          "latency_s": 0.0
+        },
+        {
+          "t": 15.0,
+          "kind": "illumination",
+          "ok": true,
+          "latency_s": null
+        },
+        {
+          "t": 17.0,
+          "kind": "new",
+          "ok": true,
+          "latency_s": 0.0
+        }
+      ]
+    },
+    "keyframes": 5
+  },
+  "sweep": [
+    {
+      "change": 4.0,
+      "novelty": 6.0,
+      "keyframes": 5,
+      "recall": 1.0,
+      "false": 0,
+      "nuisance_rejected": "2/2"
+    },
+    {
+      "change": 4.0,
+      "novelty": 10.0,
+      "keyframes": 5,
+      "recall": 1.0,
+      "false": 0,
+      "nuisance_rejected": "2/2"
+    },
+    {
+      "change": 4.0,
+      "novelty": 15.0,
+      "keyframes": 5,
+      "recall": 1.0,
+      "false": 0,
+      "nuisance_rejected": "2/2"
+    },
+    {
+      "change": 4.0,
+      "novelty": 25.0,
+      "keyframes": 4,
+      "recall": 0.75,
+      "false": 0,
+      "nuisance_rejected": "2/2"
+    },
+    {
+      "change": 4.0,
+      "novelty": 35.0,
+      "keyframes": 3,
+      "recall": 0.5,
+      "false": 0,
+      "nuisance_rejected": "2/2"
+    },
+    {
+      "change": 8.0,
+      "novelty": 6.0,
+      "keyframes": 5,
+      "recall": 1.0,
+      "false": 0,
+      "nuisance_rejected": "2/2"
+    },
+    {
+      "change": 8.0,
+      "novelty": 10.0,
+      "keyframes": 5,
+      "recall": 1.0,
+      "false": 0,
+      "nuisance_rejected": "2/2"
+    },
+    {
+      "change": 8.0,
+      "novelty": 15.0,
+      "keyframes": 5,
+      "recall": 1.0,
+      "false": 0,
+      "nuisance_rejected": "2/2"
+    },
+    {
+      "change": 8.0,
+      "novelty": 25.0,
+      "keyframes": 4,
+      "recall": 0.75,
+      "false": 0,
+      "nuisance_rejected": "2/2"
+    },
+    {
+      "change": 8.0,
+      "novelty": 35.0,
+      "keyframes": 3,
+      "recall": 0.5,
+      "false": 0,
+      "nuisance_rejected": "2/2"
+    },
+    {
+      "change": 12.0,
+      "novelty": 6.0,
+      "keyframes": 5,
+      "recall": 1.0,
+      "false": 0,
+      "nuisance_rejected": "2/2"
+    },
+    {
+      "change": 12.0,
+      "novelty": 10.0,
+      "keyframes": 5,
+      "recall": 1.0,
+      "false": 0,
+      "nuisance_rejected": "2/2"
+    },
+    {
+      "change": 12.0,
+      "novelty": 15.0,
+      "keyframes": 5,
+      "recall": 1.0,
+      "false": 0,
+      "nuisance_rejected": "2/2"
+    },
+    {
+      "change": 12.0,
+      "novelty": 25.0,
+      "keyframes": 4,
+      "recall": 0.75,
+      "false": 0,
+      "nuisance_rejected": "2/2"
+    },
+    {
+      "change": 12.0,
+      "novelty": 35.0,
+      "keyframes": 3,
+      "recall": 0.5,
+      "false": 0,
+      "nuisance_rejected": "2/2"
+    },
+    {
+      "change": 20.0,
+      "novelty": 6.0,
+      "keyframes": 5,
+      "recall": 1.0,
+      "false": 0,
+      "nuisance_rejected": "2/2"
+    },
+    {
+      "change": 20.0,
+      "novelty": 10.0,
+      "keyframes": 5,
+      "recall": 1.0,
+      "false": 0,
+      "nuisance_rejected": "2/2"
+    },
+    {
+      "change": 20.0,
+      "novelty": 15.0,
+      "keyframes": 5,
+      "recall": 1.0,
+      "false": 0,
+      "nuisance_rejected": "2/2"
+    },
+    {
+      "change": 20.0,
+      "novelty": 25.0,
+      "keyframes": 4,
+      "recall": 0.75,
+      "false": 0,
+      "nuisance_rejected": "2/2"
+    },
+    {
+      "change": 20.0,
+      "novelty": 35.0,
+      "keyframes": 3,
+      "recall": 0.5,
+      "false": 0,
+      "nuisance_rejected": "2/2"
+    },
+    {
+      "change": 30.0,
+      "novelty": 6.0,
+      "keyframes": 4,
+      "recall": 0.75,
+      "false": 0,
+      "nuisance_rejected": "2/2"
+    },
+    {
+      "change": 30.0,
+      "novelty": 10.0,
+      "keyframes": 4,
+      "recall": 0.75,
+      "false": 0,
+      "nuisance_rejected": "2/2"
+    },
+    {
+      "change": 30.0,
+      "novelty": 15.0,
+      "keyframes": 4,
+      "recall": 0.75,
+      "false": 0,
+      "nuisance_rejected": "2/2"
+    },
+    {
+      "change": 30.0,
+      "novelty": 25.0,
+      "keyframes": 4,
+      "recall": 0.75,
+      "false": 0,
+      "nuisance_rejected": "2/2"
+    },
+    {
+      "change": 30.0,
+      "novelty": 35.0,
+      "keyframes": 3,
+      "recall": 0.5,
+      "false": 0,
+      "nuisance_rejected": "2/2"
+    }
+  ],
+  "descriptions": [
+    {
+      "t": 0.0,
+      "expected_any": [],
+      "hit": true,
+      "latency_ms": 3594,
+      "text": "A digital graphic shows a minimalist figure from behind, with brown hair, a beige head, and a blue shirt, seated at a brown desk against a light grey wall."
+    },
+    {
+      "t": 3.25,
+      "expected_any": [
+        "mug",
+        "cup",
+        "red"
+      ],
+      "hit": true,
+      "latency_ms": 1166,
+      "text": "A person in a blue shirt with brown hair faces away, sitting at a brown table. To the right, there is a single red mug with a handle."
+    },
+    {
+      "t": 6.25,
+      "expected_any": [
+        "open",
+        "24"
+      ],
+      "hit": true,
+      "latency_ms": 1828,
+      "text": "A stylized figure with brown hair and a blue shirt sits at a brown table. A red mug sits to the right. A white sign partially covers the person, displaying the text \"OPEN 24\"."
+    },
+    {
+      "t": 12.25,
+      "expected_any": [
+        "book",
+        "blue"
+      ],
+      "hit": true,
+      "latency_ms": 4959,
+      "text": "A person with brown hair sits at a brown table facing forward, wearing a blue shirt. To their right rests a blue and white box. The background is a plain gray wall."
+    },
+    {
+      "t": 17.25,
+      "expected_any": [
+        "three",
+        "3",
+        "finger",
+        "hand"
+      ],
+      "hit": true,
+      "latency_ms": 3035,
+      "text": "A stylized cartoon figure with a blue shirt and dark hat sits behind a brown surface. The figure's right hand is raised with three fingers held up. A blue rectangular object rests on the surface to the right."
+    }
+  ],
+  "description_keyword_retention": "5/5"
+}

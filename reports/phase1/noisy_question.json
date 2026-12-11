@@ -1,0 +1,34 @@
+{
+  "session_id": "5759233b0049",
+  "resumed_flags": [
+    false
+  ],
+  "turns": [
+    {
+      "utterance_id": 1,
+      "speech_ms": 1312,
+      "eot_detect_ms": 399.8,
+      "boundary_err_ms": 10.0,
+      "transcript": "Is there a cup on the table?",
+      "reused_speculative": true,
+      "asr_after_commit_ms": 1.1
+    }
+  ],
+  "n_turns": 1,
+  "expected_turns": 1,
+  "speculative_discards": 0,
+  "last_transport_stats": {
+    "type": "TransportStats",
+    "t_ns": 451324703000000,
+    "audio_frames": 166,
+    "video_frames": 0,
+    "audio_gaps": 0,
+    "video_gaps": 0,
+    "out_of_order": 0,
+    "bytes_in": 106240,
+    "outbound_dropped": 0,
+    "reconnects": 0,
+    "rtt_ms": null,
+    "audio_queue_depth": 0
+  }
+}

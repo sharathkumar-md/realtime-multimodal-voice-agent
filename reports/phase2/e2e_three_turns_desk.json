@@ -1,0 +1,127 @@
+{
+  "session_id": "0846fbebd38d",
+  "resumed_flags": [
+    false
+  ],
+  "turns": [
+    {
+      "utterance_id": 1,
+      "speech_ms": 544,
+      "eot_detect_ms": 338.9,
+      "boundary_err_ms": 0.0,
+      "transcript": "Hello there.",
+      "reused_speculative": true,
+      "asr_after_commit_ms": 134.9
+    },
+    {
+      "utterance_id": 2,
+      "speech_ms": 1440,
+      "eot_detect_ms": 336.6,
+      "boundary_err_ms": 0.0,
+      "transcript": "How many fingers am I holding up?",
+      "reused_speculative": true,
+      "asr_after_commit_ms": 101.6
+    },
+    {
+      "utterance_id": 3,
+      "speech_ms": 1344,
+      "eot_detect_ms": 324.1,
+      "boundary_err_ms": 60.0,
+      "transcript": "Thanks, that is all for now.",
+      "reused_speculative": true,
+      "asr_after_commit_ms": 99.2
+    }
+  ],
+  "keyframes": [
+    {
+      "keyframe_id": 1,
+      "seq": 1,
+      "reason": "first",
+      "change": 255.0,
+      "novelty": 255.0
+    },
+    {
+      "keyframe_id": 2,
+      "seq": 14,
+      "reason": "change",
+      "change": 60.17,
+      "novelty": 60.02
+    },
+    {
+      "keyframe_id": 3,
+      "seq": 26,
+      "reason": "change",
+      "change": 42.6,
+      "novelty": 42.76
+    },
+    {
+      "keyframe_id": 4,
+      "seq": 50,
+      "reason": "change",
+      "change": 49.87,
+      "novelty": 30.9
+    },
+    {
+      "keyframe_id": 5,
+      "seq": 70,
+      "reason": "change",
+      "change": 18.51,
+      "novelty": 19.49
+    }
+  ],
+  "descriptions": [
+    {
+      "keyframe_id": 1,
+      "trigger": "keyframe",
+      "latency_ms": 2340.2,
+      "text": "A simplified figure sits facing forward against a light wall above a brown surface. The person wears a blue shirt, has a round peach-colored head, and sports dark brown hair on top."
+    },
+    {
+      "keyframe_id": 2,
+      "trigger": "keyframe",
+      "latency_ms": 3561.2,
+      "text": "A simplified cartoon avatar of a person with brown hair and a blue shirt sits at a brown desk against a gray wall. A red mug sits on the desk to the right of the avatar."
+    },
+    {
+      "keyframe_id": 3,
+      "trigger": "keyframe",
+      "latency_ms": 7887.3,
+      "text": "A person is seated behind a brown table, partially blocked by a white sign reading \"OPEN 24\". To the right of the person sits a red mug."
+    },
+    {
+      "keyframe_id": 4,
+      "trigger": "keyframe",
+      "latency_ms": 4004.3,
+      "text": "A simplified cartoon illustration shows a person with brown hair and a blue shirt sitting at a brown table. A small blue and white box rests on the table to the right of the person."
+    }
+  ],
+  "last_vision_stats": {
+    "type": "VisionStats",
+    "t_ns": 455103437000000,
+    "frames_in": 80,
+    "stage_a_pass": 10,
+    "keyframes": 5,
+    "descriptions": 4,
+    "describe_errors": 0,
+    "rate_limited": 1,
+    "coalesced": 0,
+    "avg_filter_ms": 1.33
+  },
+  "n_turns": 3,
+  "expected_turns": 3,
+  "speculative_discards": 0,
+  "last_transport_stats": {
+    "type": "TransportStats",
+    "t_ns": 455103437000000,
+    "audio_frames": 1000,
+    "video_frames": 80,
+    "audio_gaps": 0,
+    "video_gaps": 0,
+    "out_of_order": 0,
+    "bytes_in": 1504805,
+    "outbound_dropped": 0,
+    "reconnects": 0,
+    "rtt_ms": null,
+    "audio_queue_depth": 0
+  }
+}

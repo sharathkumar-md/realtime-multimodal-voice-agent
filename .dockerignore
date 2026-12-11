@@ -1,0 +1,10 @@
+.venv
+.env
+**/__pycache__
+*.pyc
+logs
+reports
+models_cache
+spike
+*.pdf
+.git

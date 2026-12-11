@@ -1,0 +1,1106 @@
+{
+  "barge_in": {
+    "interrupts": 0,
+    "interrupts_ok": 0,
+    "probes": 0,
+    "probes_ok": 0,
+    "probes_paused": 0,
+    "pause_ms": {
+      "n": 0
+    },
+    "cancel_ms": {
+      "n": 0
+    },
+    "rows": []
+  },
+  "generated": "2026-12-11 11:35:21",
+  "runs": 2,
+  "scenarios": [
+    "single_question",
+    "three_turns",
+    "mid_sentence_pause"
+  ],
+  "turns": 10,
+  "turns_without_audio": 0,
+  "ttfab_client": {
+    "n": 10,
+    "p50": 513.4,
+    "p90": 807.5,
+    "p99": 826.4,
+    "mean": 565.8,
+    "min": 404.6,
+    "max": 828.5,
+    "under_500ms": "50%"
+  },
+  "ttfab_server": {
+    "n": 10,
+    "p50": 507.5,
+    "p90": 800.1,
+    "p99": 825.2,
+    "mean": 560.8,
+    "min": 390.0,
+    "max": 828.0,
+    "under_500ms": "50%"
+  },
+  "ttfa_audible": {
+    "n": 10,
+    "p50": 550.3,
+    "p90": 838.5,
+    "p99": 859.0,
+    "mean": 599.9,
+    "min": 438.6,
+    "max": 861.3,
+    "under_500ms": "40%"
+  },
+  "breakdown": {
+    "commit_ms": {
+      "n": 10,
+      "p50": 313.0,
+      "p90": 328.0,
+      "p99": 328.0,
+      "mean": 315.5,
+      "min": 296.0,
+      "max": 328.0,
+      "under_500ms": "100%"
+    },
+    "spec_start_ms": {
+      "n": 10,
+      "p50": 179.0,
+      "p90": 220.6,
+      "p99": 233.6,
+      "mean": 185.7,
+      "min": 156.0,
+      "max": 235.0,
+      "under_500ms": "100%"
+    },
+    "llm_first_token_ms": {
+      "n": 10,
+      "p50": 312.5,
+      "p90": 575.4,
+      "p99": 675.8,
+      "mean": 379.5,
+      "min": 234.0,
+      "max": 687.0,
+      "under_500ms": "70%"
+    },
+    "first_phrase_ms": {
+      "n": 10,
+      "p50": 320.5,
+      "p90": 588.9,
+      "p99": 677.2,
+      "mean": 389.0,
+      "min": 250.0,
+      "max": 687.0,
+      "under_500ms": "70%"
+    },
+    "tts_first_audio_ms": {
+      "n": 10,
+      "p50": 507.5,
+      "p90": 800.1,
+      "p99": 825.2,
+      "mean": 560.8,
+      "min": 390.0,
+      "max": 828.0,
+      "under_500ms": "50%"
+    }
+  },
+  "accuracy": {
+    "scored": 0,
+    "correct": 0,
+    "pct": "n/a"
+  },
+  "answers": [],
+  "cancelled": 6,
+  "raw_runs": [
+    {
+      "session_id": "7abdc3ba6d2e",
+      "barge_ins": [],
+      "resumed_flags": [
+        false
+      ],
+      "turns": [
+        {
+          "utterance_id": 1,
+          "speech_ms": 2016,
+          "eot_detect_ms": 333.3,
+          "voiced_end_s": 2.64,
+          "boundary_err_ms": 30.0,
+          "transcript": "What am I holding up to the camera right now?",
+          "reused_speculative": true,
+          "asr_after_commit_ms": 0.0,
+          "ttfab_client_ms": 489.6,
+          "ttfa_audible_ms": 519.9,
+          "ttfab_server_ms": 484.0,
+          "breakdown_ms": {
+            "spec_start_ms": 187.0,
+            "llm_first_token_ms": 281.0,
+            "first_phrase_ms": 281.0,
+            "tts_first_audio_ms": 484.0,
+            "commit_ms": 328.0
+          },
+          "llm_model": "qwen/qwen3.8-27b",
+          "visual_sources": "gemini:2.8s",
+          "answer": "I don't see you holding anything up to the camera right now.",
+          "answer_audio_s": 3.19
+        }
+      ],
+      "keyframes": [
+        {
+          "keyframe_id": 1,
+          "seq": 1,
+          "reason": "first",
+          "change": 255.0,
+          "novelty": 255.0
+        },
+        {
+          "keyframe_id": 2,
+          "seq": 14,
+          "reason": "change",
+          "change": 60.17,
+          "novelty": 60.02
+        },
+        {
+          "keyframe_id": 3,
+          "seq": 26,
+          "reason": "change",
+          "change": 42.6,
+          "novelty": 42.76
+        },
+        {
+          "keyframe_id": 4,
+          "seq": 50,
+          "reason": "change",
+          "change": 49.87,
+          "novelty": 30.9
+        },
+        {
+          "keyframe_id": 5,
+          "seq": 70,
+          "reason": "change",
+          "change": 18.51,
+          "novelty": 19.49
+        }
+      ],
+      "descriptions": [
+        {
+          "keyframe_id": 1,
+          "trigger": "keyframe",
+          "latency_ms": 1166.1,
+          "text": "A stylized figure sits behind a brown desk, viewed from behind. The person wears a blue shirt, has a peach-colored head, and dark brown hair."
+        },
+        {
+          "keyframe_id": 2,
+          "trigger": "keyframe",
+          "latency_ms": 832.9,
+          "text": "A stylized graphic shows a person wearing a blue shirt and a dark cap sitting behind a brown table. A single red coffee mug sits on the table to their right."
+        },
+        {
+          "keyframe_id": 3,
+          "trigger": "keyframe",
+          "latency_ms": 768.7,
+          "text": "A person sits behind a blue object and partially hides behind a white sign that reads \"OPEN 24\". To the right, a red mug sits on a brown surface against a grey wall."
+        },
+        {
+          "keyframe_id": 4,
+          "trigger": "keyframe",
+          "latency_ms": 942.1,
+          "text": "A person with brown hair sits at a brown table, facing forward. They wear a blue shirt, and a blue and white box rests on the table to their right."
+        },
+        {
+          "keyframe_id": 5,
+          "trigger": "keyframe",
+          "latency_ms": 784.6,
+          "text": "A stylized illustration shows a person in a blue shirt with brown hair and a dark cap. Their right arm is raised with four fingers extended. To their right, a blue book rests on a brown surface against a grey background."
+        }
+      ],
+      "last_vision_stats": {
+        "type": "VisionStats",
+        "t_ns": 500765390000000,
+        "frames_in": 80,
+        "stage_a_pass": 10,
+        "keyframes": 5,
+        "descriptions": 5,
+        "describe_errors": 0,
+        "rate_limited": 0,
+        "coalesced": 0,
+        "avg_filter_ms": 1.32
+      },
+      "n_turns": 1,
+      "expected_turns": 1,
+      "speculative_discards": 0,
+      "cancelled_generations": [],
+      "last_transport_stats": {
+        "type": "TransportStats",
+        "t_ns": 500765390000000,
+        "audio_frames": 1000,
+        "video_frames": 80,
+        "audio_gaps": 0,
+        "video_gaps": 0,
+        "out_of_order": 0,
+        "bytes_in": 1504805,
+        "outbound_dropped": 0,
+        "reconnects": 0,
+        "rtt_ms": null,
+        "audio_queue_depth": 0
+      },
+      "scenario": "single_question",
+      "video": "desk_scene",
+      "barge_in_scores": [],
+      "answers": []
+    },
+    {
+      "session_id": "6e652665fee3",
+      "barge_ins": [
+        {
+          "gen_id": 1,
+          "onset_seq": 135,
+          "onset_s": 2.7,
+          "label_start_s": 2.62,
+          "vad_fire_ms": 2.0,
+          "pause_ms": 82.0,
+          "server_ms": 0.0,
+          "outcome": "cancelled",
+          "cancel_ms": 143.4,
+          "heard_ms": 1041.0
+        },
+        {
+          "gen_id": 2,
+          "onset_seq": 282,
+          "onset_s": 5.64,
+          "label_start_s": 5.6,
+          "vad_fire_ms": 1.8,
+          "pause_ms": 41.8,
+          "server_ms": 0.0,
+          "outcome": "cancelled",
+          "cancel_ms": 86.0,
+          "heard_ms": 819.0
+        }
+      ],
+      "resumed_flags": [
+        false
+      ],
+      "turns": [
+        {
+          "utterance_id": 1,
+          "speech_ms": 544,
+          "eot_detect_ms": 333.1,
+          "voiced_end_s": 1.12,
+          "boundary_err_ms": 0.0,
+          "transcript": "Hello there.",
+          "reused_speculative": true,
+          "asr_after_commit_ms": 0.0,
+          "ttfab_client_ms": 537.1,
+          "ttfa_audible_ms": 580.7,
+          "ttfab_server_ms": 531.0,
+          "breakdown_ms": {
+            "spec_start_ms": 156.0,
+            "llm_first_token_ms": 328.0,
+            "first_phrase_ms": 344.0,
+            "tts_first_audio_ms": 531.0,
+            "commit_ms": 328.0
+          },
+          "llm_model": "qwen/qwen3.8-27b",
+          "visual_sources": "",
+          "answer": "Hello! It's great to see you. How can I help you today?",
+          "answer_audio_s": 3.5
+        },
+        {
+          "utterance_id": 2,
+          "speech_ms": 1440,
+          "eot_detect_ms": 320.6,
+          "voiced_end_s": 4.1,
+          "boundary_err_ms": 0.0,
+          "transcript": "How many fingers am I holding up?",
+          "reused_speculative": true,
+          "asr_after_commit_ms": 0.0,
+          "ttfab_client_ms": 730.0,
+          "ttfa_audible_ms": 761.8,
+          "ttfab_server_ms": 718.0,
+          "breakdown_ms": {
+            "spec_start_ms": 218.0,
+            "llm_first_token_ms": 515.0,
+            "first_phrase_ms": 531.0,
+            "tts_first_audio_ms": 718.0,
+            "commit_ms": 312.0
+          },
+          "llm_model": "qwen/qwen3.8-27b",
+          "visual_sources": "live_image,gemini:4.3s",
+          "answer": "I can\u2019t see any hands or fingers right now\u2014just your head, shoulders, and the red mug on the table.",
+          "answer_audio_s": 6.22
+        },
+        {
+          "utterance_id": 3,
+          "speech_ms": 1344,
+          "eot_detect_ms": 325.2,
+          "voiced_end_s": 6.96,
+          "boundary_err_ms": 60.0,
+          "transcript": "Thanks, that is all for now.",
+          "reused_speculative": true,
+          "asr_after_commit_ms": 0.0,
+          "ttfab_client_ms": 436.4,
+          "ttfa_audible_ms": 469.0,
+          "ttfab_server_ms": 437.0,
+          "breakdown_ms": {
+            "spec_start_ms": 156.0,
+            "llm_first_token_ms": 266.0,
+            "first_phrase_ms": 266.0,
+            "tts_first_audio_ms": 437.0,
+            "commit_ms": 328.0
+          },
+          "llm_model": "qwen/qwen3.8-27b",
+          "visual_sources": "gemini:3.9s,gemini:7.1s",
+          "answer": "You're welcome! Have a great day.",
+          "answer_audio_s": 2.08
+        }
+      ],
+      "keyframes": [
+        {
+          "keyframe_id": 1,
+          "seq": 1,
+          "reason": "first",
+          "change": 255.0,
+          "novelty": 255.0
+        },
+        {
+          "keyframe_id": 2,
+          "seq": 14,
+          "reason": "change",
+          "change": 60.17,
+          "novelty": 60.02
+        },
+        {
+          "keyframe_id": 3,
+          "seq": 26,
+          "reason": "change",
+          "change": 42.6,
+          "novelty": 42.76
+        },
+        {
+          "keyframe_id": 4,
+          "seq": 50,
+          "reason": "change",
+          "change": 49.87,
+          "novelty": 30.9
+        },
+        {
+          "keyframe_id": 5,
+          "seq": 70,
+          "reason": "change",
+          "change": 18.51,
+          "novelty": 19.49
+        }
+      ],
+      "descriptions": [
+        {
+          "keyframe_id": 1,
+          "trigger": "keyframe",
+          "latency_ms": 1397.8,
+          "text": "A simplified, graphic-style avatar sits at a brown table against a plain gray wall. The figure features a dark brown oval head covering, a peach-colored circular face, and a blue rectangular torso."
+        },
+        {
+          "keyframe_id": 2,
+          "trigger": "keyframe",
+          "latency_ms": 1202.9,
+          "text": "A person facing forward sits at a table against a light grey wall. The person has a peach-coloured round face and dark brown hair, and wears a blue shirt. A red mug sits on the brown table to the person's right."
+        },
+        {
+          "keyframe_id": 3,
+          "trigger": "keyframe",
+          "latency_ms": 670.7,
+          "text": "A person with brown hair sits behind a blue surface, facing away from the camera. They hold a rectangular sign that reads \"OPEN 24\" in front of their head. A red mug sits on the surface to the right."
+        },
+        {
+          "keyframe_id": 4,
+          "trigger": "keyframe",
+          "latency_ms": 937.3,
+          "text": "A person sits behind a blue desk with dark brown hair and a blue shirt. A blue and white box rests on the desk to their right. The background is plain grey."
+        },
+        {
+          "keyframe_id": 5,
+          "trigger": "keyframe",
+          "latency_ms": 1217.8,
+          "text": "A stylized person with brown hair and a blue shirt sits with a raised hand showing four fingers. A blue book lies on the table nearby against a gray wall."
+        }
+      ],
+      "last_vision_stats": {
+        "type": "VisionStats",
+        "t_ns": 500795421000000,
+        "frames_in": 80,
+        "stage_a_pass": 10,
+        "keyframes": 5,
+        "descriptions": 5,
+        "describe_errors": 0,
+        "rate_limited": 0,
+        "coalesced": 0,
+        "avg_filter_ms": 1.33
+      },
+      "n_turns": 3,
+      "expected_turns": 3,
+      "speculative_discards": 0,
+      "cancelled_generations": [
+        {
+          "gen_id": 1,
+          "reason": "barge_in"
+        },
+        {
+          "gen_id": 2,
+          "reason": "barge_in"
+        }
+      ],
+      "last_transport_stats": {
+        "type": "TransportStats",
+        "t_ns": 500795421000000,
+        "audio_frames": 1000,
+        "video_frames": 80,
+        "audio_gaps": 0,
+        "video_gaps": 0,
+        "out_of_order": 0,
+        "bytes_in": 1504805,
+        "outbound_dropped": 0,
+        "reconnects": 0,
+        "rtt_ms": null,
+        "audio_queue_depth": 0
+      },
+      "scenario": "three_turns",
+      "video": "desk_scene",
+      "barge_in_scores": [],
+      "answers": []
+    },
+    {
+      "session_id": "31e3b0e812bc",
+      "barge_ins": [],
+      "resumed_flags": [
+        false
+      ],
+      "turns": [
+        {
+          "utterance_id": 1,
+          "speech_ms": 2112,
+          "eot_detect_ms": 323.7,
+          "voiced_end_s": 2.76,
+          "boundary_err_ms": 10.0,
+          "transcript": "Can you tell me what color my shirt is?",
+          "reused_speculative": true,
+          "asr_after_commit_ms": 0.0,
+          "ttfab_client_ms": 565.7,
+          "ttfa_audible_ms": 599.6,
+          "ttfab_server_ms": 563.0,
+          "breakdown_ms": {
+            "spec_start_ms": 219.0,
+            "llm_first_token_ms": 359.0,
+            "first_phrase_ms": 375.0,
+            "tts_first_audio_ms": 563.0,
+            "commit_ms": 313.0
+          },
+          "llm_model": "qwen/qwen3.8-27b",
+          "visual_sources": "gemini:3.0s",
+          "answer": "Your shirt is blue.",
+          "answer_audio_s": 1.24
+        }
+      ],
+      "keyframes": [
+        {
+          "keyframe_id": 1,
+          "seq": 1,
+          "reason": "first",
+          "change": 255.0,
+          "novelty": 255.0
+        },
+        {
+          "keyframe_id": 2,
+          "seq": 14,
+          "reason": "change",
+          "change": 60.17,
+          "novelty": 60.02
+        },
+        {
+          "keyframe_id": 3,
+          "seq": 26,
+          "reason": "change",
+          "change": 42.6,
+          "novelty": 42.76
+        },
+        {
+          "keyframe_id": 4,
+          "seq": 50,
+          "reason": "change",
+          "change": 49.87,
+          "novelty": 30.9
+        },
+        {
+          "keyframe_id": 5,
+          "seq": 70,
+          "reason": "change",
+          "change": 18.51,
+          "novelty": 19.49
+        }
+      ],
+      "descriptions": [
+        {
+          "keyframe_id": 1,
+          "trigger": "keyframe",
+          "latency_ms": 2928.2,
+          "text": "A person wearing a blue shirt is visible from the chest up, seated against a plain background. They have brown hair and are facing forward."
+        },
+        {
+          "keyframe_id": 2,
+          "trigger": "keyframe",
+          "latency_ms": 1424.0,
+          "text": "A stylized person with brown hair and a blue shirt sits at a brown table facing forward. Next to them on the right is a red mug with a handle."
+        },
+        {
+          "keyframe_id": 3,
+          "trigger": "keyframe",
+          "latency_ms": 639.6,
+          "text": "A stylized figure wearing blue clothing sits at a brown table next to a red mug. The figure holds a white rectangular sign displaying the text \"OPEN 24\" in black, partially obscuring the face."
+        },
+        {
+          "keyframe_id": 4,
+          "trigger": "keyframe",
+          "latency_ms": 1743.6,
+          "text": "A minimalist graphic shows a person with a brown hairstyle, peach-colored head, and blue torso sitting behind a brown desk. To the person's right is a blue rectangular object with a white top edge against a plain grey wall."
+        },
+        {
+          "keyframe_id": 5,
+          "trigger": "keyframe",
+          "latency_ms": 971.2,
+          "text": "A stylized figure in a blue shirt with brown hair sits at a brown table. They have their right hand raised with four fingers extended upward near a blue object."
+        }
+      ],
+      "last_vision_stats": {
+        "type": "VisionStats",
+        "t_ns": 500825500000000,
+        "frames_in": 80,
+        "stage_a_pass": 10,
+        "keyframes": 5,
+        "descriptions": 5,
+        "describe_errors": 0,
+        "rate_limited": 0,
+        "coalesced": 0,
+        "avg_filter_ms": 1.25
+      },
+      "n_turns": 1,
+      "expected_turns": 1,
+      "speculative_discards": 1,
+      "cancelled_generations": [
+        {
+          "gen_id": 1,
+          "reason": "user_resumed"
+        }
+      ],
+      "last_transport_stats": {
+        "type": "TransportStats",
+        "t_ns": 500825500000000,
+        "audio_frames": 1000,
+        "video_frames": 80,
+        "audio_gaps": 0,
+        "video_gaps": 0,
+        "out_of_order": 0,
+        "bytes_in": 1504805,
+        "outbound_dropped": 0,
+        "reconnects": 0,
+        "rtt_ms": null,
+        "audio_queue_depth": 0
+      },
+      "scenario": "mid_sentence_pause",
+      "video": "desk_scene",
+      "barge_in_scores": [],
+      "answers": []
+    },
+    {
+      "session_id": "ae3331adedb9",
+      "barge_ins": [],
+      "resumed_flags": [
+        false
+      ],
+      "turns": [
+        {
+          "utterance_id": 1,
+          "speech_ms": 2016,
+          "eot_detect_ms": 323.4,
+          "voiced_end_s": 2.64,
+          "boundary_err_ms": 30.0,
+          "transcript": "What am I holding up to the camera right now?",
+          "reused_speculative": true,
+          "asr_after_commit_ms": 0.0,
+          "ttfab_client_ms": 441.6,
+          "ttfa_audible_ms": 471.6,
+          "ttfab_server_ms": 438.0,
+          "breakdown_ms": {
+            "spec_start_ms": 203.0,
+            "llm_first_token_ms": 297.0,
+            "first_phrase_ms": 297.0,
+            "tts_first_audio_ms": 438.0,
+            "commit_ms": 313.0
+          },
+          "llm_model": "qwen/qwen3.8-27b",
+          "visual_sources": "gemini:2.8s",
+          "answer": "I don't see you holding anything up to the camera right now.",
+          "answer_audio_s": 3.19
+        }
+      ],
+      "keyframes": [
+        {
+          "keyframe_id": 1,
+          "seq": 1,
+          "reason": "first",
+          "change": 255.0,
+          "novelty": 255.0
+        },
+        {
+          "keyframe_id": 2,
+          "seq": 14,
+          "reason": "change",
+          "change": 60.17,
+          "novelty": 60.02
+        },
+        {
+          "keyframe_id": 3,
+          "seq": 26,
+          "reason": "change",
+          "change": 42.6,
+          "novelty": 42.76
+        },
+        {
+          "keyframe_id": 4,
+          "seq": 50,
+          "reason": "change",
+          "change": 49.87,
+          "novelty": 30.9
+        },
+        {
+          "keyframe_id": 5,
+          "seq": 70,
+          "reason": "change",
+          "change": 18.51,
+          "novelty": 19.49
+        }
+      ],
+      "descriptions": [
+        {
+          "keyframe_id": 1,
+          "trigger": "keyframe",
+          "latency_ms": 1220.5,
+          "text": "A stylized, simple illustration of a person sitting at a desk against a grey wall. The person has a round peach-colored face, dark brown hair, and wears a blue shirt. The desk is brown."
+        },
+        {
+          "keyframe_id": 2,
+          "trigger": "keyframe",
+          "latency_ms": 958.1,
+          "text": "A person is shown from the back, wearing a blue shirt and a dark hat. To their right is a red mug with a handle, resting on a brown surface against a grey background."
+        },
+        {
+          "keyframe_id": 3,
+          "trigger": "keyframe",
+          "latency_ms": 769.8,
+          "text": "A person with brown hair and a blue shirt sits at a desk, partially obscured by a rectangular sign reading \"OPEN 24\". A red mug sits to the right of the person on the desk."
+        },
+        {
+          "keyframe_id": 4,
+          "trigger": "keyframe",
+          "latency_ms": 1002.3,
+          "text": "A flat vector illustration shows a person from behind, sitting at a brown desk. The person has a round peach-colored head with dark brown hair and wears a blue shirt. To their right on the desk sits a blue box with a white lid."
+        },
+        {
+          "keyframe_id": 5,
+          "trigger": "keyframe",
+          "latency_ms": 1019.8,
+          "text": "A stylized person with brown hair and a blue shirt raises their right hand, showing four fingers up. A blue rectangular object sits on a brown table next to them against a gray background."
+        }
+      ],
+      "last_vision_stats": {
+        "type": "VisionStats",
+        "t_ns": 500855484000000,
+        "frames_in": 80,
+        "stage_a_pass": 10,
+        "keyframes": 5,
+        "descriptions": 5,
+        "describe_errors": 0,
+        "rate_limited": 0,
+        "coalesced": 0,
+        "avg_filter_ms": 1.29
+      },
+      "n_turns": 1,
+      "expected_turns": 1,
+      "speculative_discards": 0,
+      "cancelled_generations": [],
+      "last_transport_stats": {
+        "type": "TransportStats",
+        "t_ns": 500855484000000,
+        "audio_frames": 1000,
+        "video_frames": 80,
+        "audio_gaps": 0,
+        "video_gaps": 0,
+        "out_of_order": 0,
+        "bytes_in": 1504805,
+        "outbound_dropped": 0,
+        "reconnects": 0,
+        "rtt_ms": null,
+        "audio_queue_depth": 0
+      },
+      "scenario": "single_question",
+      "video": "desk_scene",
+      "barge_in_scores": [],
+      "answers": []
+    },
+    {
+      "session_id": "473edbae8045",
+      "barge_ins": [
+        {
+          "gen_id": 1,
+          "onset_seq": 135,
+          "onset_s": 2.7,
+          "label_start_s": 2.62,
+          "vad_fire_ms": 2.5,
+          "pause_ms": 82.5,
+          "server_ms": 0.0,
+          "outcome": "cancelled",
+          "cancel_ms": 132.7,
+          "heard_ms": 1165.0
+        },
+        {
+          "gen_id": 2,
+          "onset_seq": 282,
+          "onset_s": 5.64,
+          "label_start_s": 5.6,
+          "vad_fire_ms": 2.5,
+          "pause_ms": 42.5,
+          "server_ms": 0.0,
+          "outcome": "cancelled",
+          "cancel_ms": 102.9,
+          "heard_ms": 733.0
+        }
+      ],
+      "resumed_flags": [
+        false
+      ],
+      "turns": [
+        {
+          "utterance_id": 1,
+          "speech_ms": 544,
+          "eot_detect_ms": 326.9,
+          "voiced_end_s": 1.12,
+          "boundary_err_ms": 0.0,
+          "transcript": "Hello there.",
+          "reused_speculative": true,
+          "asr_after_commit_ms": 0.0,
+          "ttfab_client_ms": 419.5,
+          "ttfa_audible_ms": 460.9,
+          "ttfab_server_ms": 422.0,
+          "breakdown_ms": {
+            "spec_start_ms": 156.0,
+            "llm_first_token_ms": 234.0,
+            "first_phrase_ms": 250.0,
+            "tts_first_audio_ms": 422.0,
+            "commit_ms": 328.0
+          },
+          "llm_model": "qwen/qwen3.8-27b",
+          "visual_sources": "gemini:1.2s",
+          "answer": "Hi! I can see you're sitting at a desk. How can I help you today?",
+          "answer_audio_s": 3.85
+        },
+        {
+          "utterance_id": 2,
+          "speech_ms": 1440,
+          "eot_detect_ms": 321.1,
+          "voiced_end_s": 4.1,
+          "boundary_err_ms": 0.0,
+          "transcript": "How many fingers am I holding up?",
+          "reused_speculative": true,
+          "asr_after_commit_ms": 0.0,
+          "ttfab_client_ms": 805.2,
+          "ttfa_audible_ms": 836.0,
+          "ttfab_server_ms": 797.0,
+          "breakdown_ms": {
+            "spec_start_ms": 235.0,
+            "llm_first_token_ms": 563.0,
+            "first_phrase_ms": 578.0,
+            "tts_first_audio_ms": 797.0,
+            "commit_ms": 313.0
+          },
+          "llm_model": "qwen/qwen3.8-27b",
+          "visual_sources": "live_image,gemini:4.3s",
+          "answer": "I can\u2019t quite see your hands right now; could you hold them up closer to the camera?",
+          "answer_audio_s": 4.5
+        },
+        {
+          "utterance_id": 3,
+          "speech_ms": 1344,
+          "eot_detect_ms": 304.0,
+          "voiced_end_s": 6.96,
+          "boundary_err_ms": 60.0,
+          "transcript": "Thanks, that is all for now.",
+          "reused_speculative": true,
+          "asr_after_commit_ms": 0.0,
+          "ttfab_client_ms": 828.5,
+          "ttfa_audible_ms": 861.3,
+          "ttfab_server_ms": 828.0,
+          "breakdown_ms": {
+            "spec_start_ms": 171.0,
+            "llm_first_token_ms": 687.0,
+            "first_phrase_ms": 687.0,
+            "tts_first_audio_ms": 828.0,
+            "commit_ms": 296.0
+          },
+          "llm_model": "qwen/qwen3.8-27b",
+          "visual_sources": "gemini:3.9s,gemini:7.1s",
+          "answer": "You're welcome! Have a great day.",
+          "answer_audio_s": 2.09
+        }
+      ],
+      "keyframes": [
+        {
+          "keyframe_id": 1,
+          "seq": 1,
+          "reason": "first",
+          "change": 255.0,
+          "novelty": 255.0
+        },
+        {
+          "keyframe_id": 2,
+          "seq": 14,
+          "reason": "change",
+          "change": 60.17,
+          "novelty": 60.02
+        },
+        {
+          "keyframe_id": 3,
+          "seq": 26,
+          "reason": "change",
+          "change": 42.6,
+          "novelty": 42.76
+        },
+        {
+          "keyframe_id": 4,
+          "seq": 50,
+          "reason": "change",
+          "change": 49.87,
+          "novelty": 30.9
+        },
+        {
+          "keyframe_id": 5,
+          "seq": 70,
+          "reason": "change",
+          "change": 18.51,
+          "novelty": 19.49
+        }
+      ],
+      "descriptions": [
+        {
+          "keyframe_id": 1,
+          "trigger": "keyframe",
+          "latency_ms": 769.7,
+          "text": "A minimalist graphic shows a person with a brown circular head and dark hair seated behind a blue rectangular torso, positioned against a light background with a brown surface at the bottom."
+        },
+        {
+          "keyframe_id": 2,
+          "trigger": "keyframe",
+          "latency_ms": 1762.6,
+          "text": "A minimalist illustration shows a person from behind sitting at a brown desk, wearing a blue shirt and a brown cap. To their right stands a single red mug. The background is a plain light-gray wall."
+        },
+        {
+          "keyframe_id": 3,
+          "trigger": "keyframe",
+          "latency_ms": 1075.0,
+          "text": "A person is depicted from behind with brown hair, wearing a blue shirt. A sign reading \"OPEN 24\" is held up near the left side of their head. A red mug sits on the table to their right."
+        },
+        {
+          "keyframe_id": 4,
+          "trigger": "keyframe",
+          "latency_ms": 1357.9,
+          "text": "A minimalist, stylized graphic of a person viewed from behind sits at a brown desk against a gray wall. The person has a brown head of hair and wears a blue shirt. A blue and white rectangular object sits on the desk to the right."
+        },
+        {
+          "keyframe_id": 5,
+          "trigger": "keyframe",
+          "latency_ms": 1041.0,
+          "text": "A person with dark hair and a blue shirt sits with a raised hand, showing four fingers. Next to them is a blue object on a brown surface."
+        }
+      ],
+      "last_vision_stats": {
+        "type": "VisionStats",
+        "t_ns": 500885515000000,
+        "frames_in": 80,
+        "stage_a_pass": 10,
+        "keyframes": 5,
+        "descriptions": 5,
+        "describe_errors": 0,
+        "rate_limited": 0,
+        "coalesced": 0,
+        "avg_filter_ms": 1.21
+      },
+      "n_turns": 3,
+      "expected_turns": 3,
+      "speculative_discards": 0,
+      "cancelled_generations": [
+        {
+          "gen_id": 1,
+          "reason": "barge_in"
+        },
+        {
+          "gen_id": 2,
+          "reason": "barge_in"
+        }
+      ],
+      "last_transport_stats": {
+        "type": "TransportStats",
+        "t_ns": 500885515000000,
+        "audio_frames": 1000,
+        "video_frames": 80,
+        "audio_gaps": 0,
+        "video_gaps": 0,
+        "out_of_order": 0,
+        "bytes_in": 1504805,
+        "outbound_dropped": 0,
+        "reconnects": 0,
+        "rtt_ms": null,
+        "audio_queue_depth": 0
+      },
+      "scenario": "three_turns",
+      "video": "desk_scene",
+      "barge_in_scores": [],
+      "answers": []
+    },
+    {
+      "session_id": "bed8902d88f6",
+      "barge_ins": [],
+      "resumed_flags": [
+        false
+      ],
+      "turns": [
+        {
+          "utterance_id": 1,
+          "speech_ms": 2112,
+          "eot_detect_ms": 296.5,
+          "voiced_end_s": 2.76,
+          "boundary_err_ms": 10.0,
+          "transcript": "Can you tell me what color my shirt is?",
+          "reused_speculative": true,
+          "asr_after_commit_ms": 0.0,
+          "ttfab_client_ms": 404.6,
+          "ttfa_audible_ms": 438.6,
+          "ttfab_server_ms": 390.0,
+          "breakdown_ms": {
+            "spec_start_ms": 156.0,
+            "llm_first_token_ms": 265.0,
+            "first_phrase_ms": 281.0,
+            "tts_first_audio_ms": 390.0,
+            "commit_ms": 296.0
+          },
+          "llm_model": "qwen/qwen3.8-27b",
+          "visual_sources": "gemini:2.9s",
+          "answer": "Your shirt is blue.",
+          "answer_audio_s": 1.23
+        }
+      ],
+      "keyframes": [
+        {
+          "keyframe_id": 1,
+          "seq": 1,
+          "reason": "first",
+          "change": 255.0,
+          "novelty": 255.0
+        },
+        {
+          "keyframe_id": 2,
+          "seq": 14,
+          "reason": "change",
+          "change": 60.17,
+          "novelty": 60.02
+        },
+        {
+          "keyframe_id": 3,
+          "seq": 26,
+          "reason": "change",
+          "change": 42.6,
+          "novelty": 42.76
+        },
+        {
+          "keyframe_id": 4,
+          "seq": 50,
+          "reason": "change",
+          "change": 49.87,
+          "novelty": 30.9
+        },
+        {
+          "keyframe_id": 5,
+          "seq": 70,
+          "reason": "change",
+          "change": 18.51,
+          "novelty": 19.49
+        }
+      ],
+      "descriptions": [
+        {
+          "keyframe_id": 1,
+          "trigger": "keyframe",
+          "latency_ms": 872.9,
+          "text": "A person is visible from the chest up against a grey wall and a brown surface. They have a round peach-coloured head, dark brown hair, and are wearing a blue shirt."
+        },
+        {
+          "keyframe_id": 2,
+          "trigger": "keyframe",
+          "latency_ms": 1155.7,
+          "text": "A person is shown from the back wearing a blue shirt and dark hair, seated at a brown table. To their right sits a red mug with a handle against a grey wall."
+        },
+        {
+          "keyframe_id": 3,
+          "trigger": "keyframe",
+          "latency_ms": 777.3,
+          "text": "A person with brown hair and a blue shirt sits at a brown table next to a red mug. They hold a white sign reading \"OPEN 24\" in front of their head."
+        },
+        {
+          "keyframe_id": 4,
+          "trigger": "keyframe",
+          "latency_ms": 703.1,
+          "text": "A person with brown hair sits facing away from the camera behind a blue rectangle, with a blue and white box on the brown surface to their right against a grey wall."
+        },
+        {
+          "keyframe_id": 5,
+          "trigger": "keyframe",
+          "latency_ms": 883.1,
+          "text": "A simple illustration shows a person facing forward with their head and a blue torso visible. Their right hand is raised with four fingers extended, hovering above a small blue and white object on a brown surface against a grey wall."
+        }
+      ],
+      "last_vision_stats": {
+        "type": "VisionStats",
+        "t_ns": 500915593000000,
+        "frames_in": 80,
+        "stage_a_pass": 10,
+        "keyframes": 5,
+        "descriptions": 5,
+        "describe_errors": 0,
+        "rate_limited": 0,
+        "coalesced": 0,
+        "avg_filter_ms": 1.23
+      },
+      "n_turns": 1,
+      "expected_turns": 1,
+      "speculative_discards": 1,
+      "cancelled_generations": [
+        {
+          "gen_id": 1,
+          "reason": "user_resumed"
+        }
+      ],
+      "last_transport_stats": {
+        "type": "TransportStats",
+        "t_ns": 500915593000000,
+        "audio_frames": 1000,
+        "video_frames": 80,
+        "audio_gaps": 0,
+        "video_gaps": 0,
+        "out_of_order": 0,
+        "bytes_in": 1504805,
+        "outbound_dropped": 0,
+        "reconnects": 0,
+        "rtt_ms": null,
+        "audio_queue_depth": 0
+      },
+      "scenario": "mid_sentence_pause",
+      "video": "desk_scene",
+      "barge_in_scores": [],
+      "answers": []
+    }
+  ]
+}

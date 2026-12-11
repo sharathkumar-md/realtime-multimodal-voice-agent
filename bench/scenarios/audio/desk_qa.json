@@ -1,0 +1,64 @@
+{
+  "name": "desk_qa",
+  "sample_rate": 16000,
+  "duration_s": 50.0,
+  "video": "desk_scene_slow",
+  "speech_segments": [
+    {
+      "text": "Hi! Can you see me?",
+      "start_s": 2.5,
+      "end_s": 3.5,
+      "expect_any": []
+    },
+    {
+      "text": "What object did I just put on the desk?",
+      "start_s": 10.0,
+      "end_s": 11.73,
+      "expect_any": [
+        "mug",
+        "cup"
+      ]
+    },
+    {
+      "text": "What does the sign I'm holding say?",
+      "start_s": 17.0,
+      "end_s": 18.33,
+      "expect_any": [
+        "open",
+        "24",
+        "twenty"
+      ]
+    },
+    {
+      "text": "Am I still holding the sign?",
+      "start_s": 25.0,
+      "end_s": 26.28,
+      "expect_any": [
+        "no",
+        "not",
+        "put",
+        "don't",
+        "no longer",
+        "empty"
+      ]
+    },
+    {
+      "text": "What color is the book on the desk?",
+      "start_s": 32.5,
+      "end_s": 34.06,
+      "expect_any": [
+        "blue"
+      ]
+    },
+    {
+      "text": "How many fingers am I holding up?",
+      "start_s": 45.0,
+      "end_s": 46.48,
+      "expect_any": [
+        "three",
+        "3"
+      ]
+    }
+  ],
+  "expected_turns": 6
+}

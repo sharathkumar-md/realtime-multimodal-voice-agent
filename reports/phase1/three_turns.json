@@ -1,0 +1,52 @@
+{
+  "session_id": "c3536a22b9c7",
+  "resumed_flags": [
+    false
+  ],
+  "turns": [
+    {
+      "utterance_id": 1,
+      "speech_ms": 544,
+      "eot_detect_ms": 328.0,
+      "boundary_err_ms": 0.0,
+      "transcript": "Hello there.",
+      "reused_speculative": true,
+      "asr_after_commit_ms": 0.0
+    },
+    {
+      "utterance_id": 2,
+      "speech_ms": 1440,
+      "eot_detect_ms": 325.1,
+      "boundary_err_ms": 0.0,
+      "transcript": "How many fingers am I holding up?",
+      "reused_speculative": true,
+      "asr_after_commit_ms": 0.0
+    },
+    {
+      "utterance_id": 3,
+      "speech_ms": 1344,
+      "eot_detect_ms": 330.0,
+      "boundary_err_ms": 60.0,
+      "transcript": "Thanks, that is all for now.",
+      "reused_speculative": true,
+      "asr_after_commit_ms": 0.0
+    }
+  ],
+  "n_turns": 3,
+  "expected_turns": 3,
+  "speculative_discards": 0,
+  "last_transport_stats": {
+    "type": "TransportStats",
+    "t_ns": 451319046000000,
+    "audio_frames": 420,
+    "video_frames": 0,
+    "audio_gaps": 0,
+    "video_gaps": 0,
+    "out_of_order": 0,
+    "bytes_in": 268800,
+    "outbound_dropped": 0,
+    "reconnects": 0,
+    "rtt_ms": null,
+    "audio_queue_depth": 0
+  }
+}

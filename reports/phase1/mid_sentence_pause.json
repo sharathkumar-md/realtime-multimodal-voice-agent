@@ -1,0 +1,34 @@
+{
+  "session_id": "2b4da15d5c6a",
+  "resumed_flags": [
+    false
+  ],
+  "turns": [
+    {
+      "utterance_id": 1,
+      "speech_ms": 2112,
+      "eot_detect_ms": 302.2,
+      "boundary_err_ms": 10.0,
+      "transcript": "Can you tell me what color my shirt is?",
+      "reused_speculative": true,
+      "asr_after_commit_ms": 0.0
+    }
+  ],
+  "n_turns": 1,
+  "expected_turns": 1,
+  "speculative_discards": 1,
+  "last_transport_stats": {
+    "type": "TransportStats",
+    "t_ns": 451307468000000,
+    "audio_frames": 212,
+    "video_frames": 0,
+    "audio_gaps": 0,
+    "video_gaps": 0,
+    "out_of_order": 0,
+    "bytes_in": 135680,
+    "outbound_dropped": 0,
+    "reconnects": 0,
+    "rtt_ms": null,
+    "audio_queue_depth": 0
+  }
+}

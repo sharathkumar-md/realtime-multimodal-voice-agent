@@ -1,0 +1,62 @@
+{
+  "name": "desk_scene_slow",
+  "fps": 4,
+  "n_frames": 200,
+  "width": 512,
+  "height": 384,
+  "duration_s": 50.0,
+  "time_scale": 2.5,
+  "events": [
+    {
+      "t": 7.5,
+      "kind": "new",
+      "what": "red mug appears on the desk",
+      "keywords": [
+        "mug",
+        "cup",
+        "red"
+      ]
+    },
+    {
+      "t": 15.0,
+      "kind": "new",
+      "what": "person holds up a white card reading OPEN 24",
+      "keywords": [
+        "open",
+        "24"
+      ]
+    },
+    {
+      "t": 22.5,
+      "kind": "revisit",
+      "what": "card put away (scene equals the state at 3 s)",
+      "keywords": []
+    },
+    {
+      "t": 30.0,
+      "kind": "new",
+      "what": "mug replaced by a blue book",
+      "keywords": [
+        "book",
+        "blue"
+      ]
+    },
+    {
+      "t": 37.5,
+      "kind": "illumination",
+      "what": "lights dim by 35%, nothing else changes",
+      "keywords": []
+    },
+    {
+      "t": 42.5,
+      "kind": "new",
+      "what": "person raises a hand showing three fingers",
+      "keywords": [
+        "three",
+        "3",
+        "finger",
+        "hand"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "name": "barge_in",
+  "sample_rate": 16000,
+  "duration_s": 34.0,
+  "video": "desk_scene",
+  "speech_segments": [
+    {
+      "kind": "question",
+      "text": "Tell me a story about a brave little robot.",
+      "start_s": 1.0,
+      "end_s": 3.17,
+      "expect_any": []
+    },
+    {
+      "kind": "blip",
+      "text": "Hm.",
+      "start_s": 6.0,
+      "end_s": 6.06,
+      "expect_any": []
+    },
+    {
+      "kind": "noise",
+      "text": "<noise 400 ms>",
+      "start_s": 7.5,
+      "end_s": 7.9,
+      "expect_any": []
+    },
+    {
+      "kind": "interrupt",
+      "text": "Wait, stop. What color is my shirt?",
+      "start_s": 10.0,
+      "end_s": 12.03,
+      "expect_any": [
+        "blue"
+      ]
+    },
+    {
+      "kind": "question",
+      "text": "Now tell me a fun fact about the ocean, in detail.",
+      "start_s": 17.0,
+      "end_s": 19.72,
+      "expect_any": []
+    },
+    {
+      "kind": "interrupt",
+      "text": "Okay, thanks, that's enough.",
+      "start_s": 23.0,
+      "end_s": 24.41,
+      "expect_any": []
+    }
+  ],
+  "expected_turns": 4
+}

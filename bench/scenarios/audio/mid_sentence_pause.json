@@ -1,0 +1,19 @@
+{
+  "name": "mid_sentence_pause",
+  "sample_rate": 16000,
+  "duration_s": 4.25,
+  "noise_dbfs": null,
+  "speech_segments": [
+    {
+      "text": "Can you tell me",
+      "start_s": 0.6,
+      "end_s": 1.37
+    },
+    {
+      "text": "what color my shirt is?",
+      "start_s": 1.6,
+      "end_s": 2.75
+    }
+  ],
+  "expected_turns": 1
+}

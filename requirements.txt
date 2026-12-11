@@ -1,0 +1,30 @@
+# Install torch first (CUDA build):
+#   pip install torch torchaudio --index-url https://download.pytorch.org/whl/cu128
+numpy
+pillow
+soundfile
+python-dotenv
+# Audio: VAD / ASR / TTS (local)
+silero-vad
+onnxruntime
+faster-whisper
+kokoro
+# Kokoro's G2P needs spaCy en_core_web_sm; its GitHub download fails on some networks, so install from HF:
+#   curl -L -o en_core_web_sm-3.8.0-py3-none-any.whl https://huggingface.co/spacy/en_core_web_sm/resolve/main/en_core_web_sm-any-py3-none-any.whl
+#   pip install en_core_web_sm-3.8.0-py3-none-any.whl
+num2words
+# Optional local captioner (VISION_LOCAL_CAPTIONER=1; off by default)
+transformers>=5.27
+accelerate
+# Cloud VLM backends
+google-genai
+groq
+httpx
+# Server / transport
+fastapi
+uvicorn[standard]
+websockets
+# Report figures
+matplotlib
+# Dev / tests
+pytest

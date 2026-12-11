@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Realtime Multimodal Voice Agent</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header>
+    <h1>Realtime Multimodal Voice Agent</h1>
+    <div class="controls">
+      <button id="startBtn">Start</button>
+      <button id="stopBtn" disabled>Stop</button>
+      <label><input type="checkbox" id="videoToggle" checked> Camera</label>
+    </div>
+  </header>
+
+  <main>
+    <section class="left">
+      <video id="preview" autoplay muted playsinline></video>
+      <div class="badges">
+        <span class="badge" id="connBadge">disconnected</span>
+        <span class="badge" id="vadBadge">idle</span>
+      </div>
+      <table class="stats">
+        <tr><th>Session</th><td id="sSession">–</td></tr>
+        <tr><th>RTT</th><td id="sRtt">–</td></tr>
+        <tr><th>Audio frames sent</th><td id="sAudio">0</td></tr>
+        <tr><th>Video frames sent / skipped</th><td id="sVideo">0 / 0</td></tr>
+        <tr><th>Server audio gaps</th><td id="sGaps">0</td></tr>
+        <tr><th>Reconnects</th><td id="sReconnects">0</td></tr>
+        <tr><th>Mic sample rate</th><td id="sRate">–</td></tr>
+        <tr><th>End-of-turn detect (client-measured)</th><td id="sEot">–</td></tr>
+        <tr><th>Frames → changed → keyframes → described</th><td id="sVision">–</td></tr>
+        <tr><th>TTFAB client (first byte)</th><td id="sTtfab">–</td></tr>
+        <tr><th>TTFAB server (breakdown)</th><td id="sTtfabServer">–</td></tr>
+        <tr><th>Barge-in: speech onset → playback paused</th><td id="sBargeIn">–</td></tr>
+      </table>
+      <h2>Keyframes (outlined = described)</h2>
+      <div id="keyframes" class="keyframes"></div>
+      <h2>What the agent sees</h2>
+      <div class="scene"><div id="sceneText">–</div><div id="sceneMeta" class="meta"></div></div>
+    </section>
+
+    <section class="right">
+      <h2>Conversation</h2>
+      <div id="transcript" class="transcript"></div>
+      <h2>Log</h2>
+      <div id="log" class="log"></div>
+    </section>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
