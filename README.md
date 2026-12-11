@@ -4,6 +4,8 @@ Nova is a voice agent you can talk to while it watches you through your webcam. 
 
 It runs on a 4 GB laptop GPU (RTX 3050) plus two free-tier cloud APIs.
 
+**Demo video and PDF report:** [Google Drive folder](https://drive.google.com/drive/folders/12V8rVVjqKJIE3ITsT6zbuEK6kh8NjhX1?usp=drive_link)
+
 | Requirement | How it is met | Measured |
 |---|---|---|
 | Continuous video + audio over a socket | Binary WebSocket protocol: 20 ms PCM frames, JPEG frames, typed events | Reconnect with session resume, sequence-gap concealment |
@@ -160,6 +162,8 @@ Every field of `agent/core/config.py:Settings` can be overridden with an upper-c
 | `BARGE_IN_PAUSE` / `BARGE_IN_PAUSE_TIMEOUT_S` | true / 0.6 | Pause-on-onset fast path |
 | `VISION_LOCAL_CAPTIONER` | false | SmolVLM-256M local fallback (contends for the GPU; see below) |
 | `TTS_VOICE` | af_heart | Kokoro voice |
+
+**Live use with natural speech:** people pause mid-sentence more than the scripted benchmark voice does. For live conversation, start the server with `VAD_COMMIT_SILENCE_MS=550` (as in the demo video). Otherwise a hesitation can end the turn early. The answer is still prepared speculatively during the pause, so the extra latency is small.
 
 ## Repository layout
 
